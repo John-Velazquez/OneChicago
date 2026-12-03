@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:06:56.501810+00:00",
+  "generatedAt": "2026-12-03T00:21:22.496567+00:00",
   "source": "TVmaze",
   "episodes": [
     {
@@ -3058,6 +3058,16 @@
       "note": ""
     },
     {
+      "id": "FBI S01E01",
+      "show": "FBI",
+      "code": "S01E01",
+      "title": "Pilot",
+      "airdate": "2018-09-25",
+      "airstamp": "2018-09-26T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E01",
       "show": "Med",
       "code": "S04E01",
@@ -3084,6 +3094,16 @@
       "title": "New Normal",
       "airdate": "2018-09-26",
       "airstamp": "2018-09-27T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E02",
+      "show": "FBI",
+      "code": "S01E02",
+      "title": "Green Birds",
+      "airdate": "2018-10-02",
+      "airstamp": "2018-10-03T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3121,6 +3141,16 @@
       "crossoverGroup": "Fire S07E02"
     },
     {
+      "id": "FBI S01E03",
+      "show": "FBI",
+      "code": "S01E03",
+      "title": "Prey",
+      "airdate": "2018-10-09",
+      "airstamp": "2018-10-10T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E03",
       "show": "Med",
       "code": "S04E03",
@@ -3147,6 +3177,16 @@
       "title": "Bad Boys",
       "airdate": "2018-10-10",
       "airstamp": "2018-10-11T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E04",
+      "show": "FBI",
+      "code": "S01E04",
+      "title": "Crossfire",
+      "airdate": "2018-10-16",
+      "airstamp": "2018-10-17T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3181,6 +3221,16 @@
       "note": ""
     },
     {
+      "id": "FBI S01E05",
+      "show": "FBI",
+      "code": "S01E05",
+      "title": "Doomsday",
+      "airdate": "2018-10-23",
+      "airstamp": "2018-10-24T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E05",
       "show": "Med",
       "code": "S04E05",
@@ -3207,6 +3257,16 @@
       "title": "Fathers and Sons",
       "airdate": "2018-10-24",
       "airstamp": "2018-10-25T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E06",
+      "show": "FBI",
+      "code": "S01E06",
+      "title": "Family Man",
+      "airdate": "2018-10-30",
+      "airstamp": "2018-10-31T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3271,6 +3331,16 @@
       "note": ""
     },
     {
+      "id": "FBI S01E07",
+      "show": "FBI",
+      "code": "S01E07",
+      "title": "Cops and Robbers",
+      "airdate": "2018-11-13",
+      "airstamp": "2018-11-14T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E08",
       "show": "Med",
       "code": "S04E08",
@@ -3297,6 +3367,26 @@
       "title": "Black and Blue",
       "airdate": "2018-11-14",
       "airstamp": "2018-11-15T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E08",
+      "show": "FBI",
+      "code": "S01E08",
+      "title": "This Land is Your Land",
+      "airdate": "2018-11-20",
+      "airstamp": "2018-11-21T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E09",
+      "show": "FBI",
+      "code": "S01E09",
+      "title": "Compromised",
+      "airdate": "2018-12-04",
+      "airstamp": "2018-12-05T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3331,6 +3421,16 @@
       "note": ""
     },
     {
+      "id": "FBI S01E10",
+      "show": "FBI",
+      "code": "S01E10",
+      "title": "The Armorer's Faith",
+      "airdate": "2018-12-11",
+      "airstamp": "2018-12-12T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E10",
       "show": "Med",
       "code": "S04E10",
@@ -3361,6 +3461,16 @@
       "note": ""
     },
     {
+      "id": "FBI S01E11",
+      "show": "FBI",
+      "code": "S01E11",
+      "title": "Identity Crisis",
+      "airdate": "2019-01-15",
+      "airstamp": "2019-01-16T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E11",
       "show": "Med",
       "code": "S04E11",
@@ -3387,6 +3497,16 @@
       "title": "Trust",
       "airdate": "2019-01-16",
       "airstamp": "2019-01-17T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E12",
+      "show": "FBI",
+      "code": "S01E12",
+      "title": "A New Dawn",
+      "airdate": "2019-01-22",
+      "airstamp": "2019-01-23T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3451,6 +3571,16 @@
       "note": ""
     },
     {
+      "id": "FBI S01E13",
+      "show": "FBI",
+      "code": "S01E13",
+      "title": "Partners in Crime",
+      "airdate": "2019-02-12",
+      "airstamp": "2019-02-13T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E14",
       "show": "Med",
       "code": "S04E14",
@@ -3477,6 +3607,16 @@
       "title": "Ties That Bind",
       "airdate": "2019-02-13",
       "airstamp": "2019-02-14T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E14",
+      "show": "FBI",
+      "code": "S01E14",
+      "title": "Exposed",
+      "airdate": "2019-02-19",
+      "airstamp": "2019-02-20T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3513,6 +3653,16 @@
       "crossoverGroup": "Fire S07E15"
     },
     {
+      "id": "FBI S01E15",
+      "show": "FBI",
+      "code": "S01E15",
+      "title": "Scorched Earth",
+      "airdate": "2019-02-26",
+      "airstamp": "2019-02-27T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E16",
       "show": "Med",
       "code": "S04E16",
@@ -3539,6 +3689,26 @@
       "title": "The Forgotten",
       "airdate": "2019-02-27",
       "airstamp": "2019-02-28T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E16",
+      "show": "FBI",
+      "code": "S01E16",
+      "title": "Invisible",
+      "airdate": "2019-03-12",
+      "airstamp": "2019-03-13T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E17",
+      "show": "FBI",
+      "code": "S01E17",
+      "title": "Apex",
+      "airdate": "2019-03-26",
+      "airstamp": "2019-03-27T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3573,6 +3743,16 @@
       "note": ""
     },
     {
+      "id": "FBI S01E18",
+      "show": "FBI",
+      "code": "S01E18",
+      "title": "Most Wanted",
+      "airdate": "2019-04-02",
+      "airstamp": "2019-04-03T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E18",
       "show": "Med",
       "code": "S04E18",
@@ -3599,6 +3779,16 @@
       "title": "This City",
       "airdate": "2019-04-03",
       "airstamp": "2019-04-04T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E19",
+      "show": "FBI",
+      "code": "S01E19",
+      "title": "Conflict of Interest",
+      "airdate": "2019-04-16",
+      "airstamp": "2019-04-17T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3633,6 +3823,26 @@
       "note": ""
     },
     {
+      "id": "FBI S01E20",
+      "show": "FBI",
+      "code": "S01E20",
+      "title": "What Lies Beneath",
+      "airdate": "2019-04-30",
+      "airstamp": "2019-05-01T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E21",
+      "show": "FBI",
+      "code": "S01E21",
+      "title": "Appearances",
+      "airdate": "2019-05-07",
+      "airstamp": "2019-05-08T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S04E20",
       "show": "Med",
       "code": "S04E20",
@@ -3659,6 +3869,16 @@
       "title": "Sacrifice",
       "airdate": "2019-05-08",
       "airstamp": "2019-05-09T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S01E22",
+      "show": "FBI",
+      "code": "S01E22",
+      "title": "Closure",
+      "airdate": "2019-05-14",
+      "airstamp": "2019-05-15T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3723,6 +3943,16 @@
       "note": ""
     },
     {
+      "id": "FBI S02E01",
+      "show": "FBI",
+      "code": "S02E01",
+      "title": "Little Egypt",
+      "airdate": "2019-09-24",
+      "airstamp": "2019-09-25T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E01",
       "show": "Med",
       "code": "S05E01",
@@ -3749,6 +3979,16 @@
       "title": "Doubt",
       "airdate": "2019-09-25",
       "airstamp": "2019-09-26T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E02",
+      "show": "FBI",
+      "code": "S02E02",
+      "title": "The Lives of Others",
+      "airdate": "2019-10-01",
+      "airstamp": "2019-10-02T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3783,6 +4023,16 @@
       "note": ""
     },
     {
+      "id": "FBI S02E03",
+      "show": "FBI",
+      "code": "S02E03",
+      "title": "American Idol",
+      "airdate": "2019-10-08",
+      "airstamp": "2019-10-09T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E03",
       "show": "Med",
       "code": "S05E03",
@@ -3809,6 +4059,16 @@
       "title": "Familia",
       "airdate": "2019-10-09",
       "airstamp": "2019-10-10T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E04",
+      "show": "FBI",
+      "code": "S02E04",
+      "title": "An Imperfect Science",
+      "airdate": "2019-10-15",
+      "airstamp": "2019-10-16T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3844,6 +4104,16 @@
       "crossover": true,
       "note": "★ CROSSOVER: Part 3/3",
       "crossoverGroup": "Fire S08E04"
+    },
+    {
+      "id": "FBI S02E05",
+      "show": "FBI",
+      "code": "S02E05",
+      "title": "Crossroads",
+      "airdate": "2019-10-22",
+      "airstamp": "2019-10-23T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
     },
     {
       "id": "Med S05E05",
@@ -3906,6 +4176,16 @@
       "note": ""
     },
     {
+      "id": "FBI S02E06",
+      "show": "FBI",
+      "code": "S02E06",
+      "title": "Outsider",
+      "airdate": "2019-11-05",
+      "airstamp": "2019-11-06T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E07",
       "show": "Med",
       "code": "S05E07",
@@ -3932,6 +4212,16 @@
       "title": "Informant",
       "airdate": "2019-11-06",
       "airstamp": "2019-11-07T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E07",
+      "show": "FBI",
+      "code": "S02E07",
+      "title": "Undisclosed",
+      "airdate": "2019-11-12",
+      "airstamp": "2019-11-13T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -3966,6 +4256,16 @@
       "note": ""
     },
     {
+      "id": "FBI S02E08",
+      "show": "FBI",
+      "code": "S02E08",
+      "title": "Codename: Ferdinand",
+      "airdate": "2019-11-19",
+      "airstamp": "2019-11-20T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E09",
       "show": "Med",
       "code": "S05E09",
@@ -3992,6 +4292,46 @@
       "title": "Absolution",
       "airdate": "2019-11-20",
       "airstamp": "2019-11-21T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E09",
+      "show": "FBI",
+      "code": "S02E09",
+      "title": "Salvation",
+      "airdate": "2019-11-26",
+      "airstamp": "2019-11-27T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E10",
+      "show": "FBI",
+      "code": "S02E10",
+      "title": "Ties that Bind",
+      "airdate": "2019-12-17",
+      "airstamp": "2019-12-18T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E11",
+      "show": "FBI",
+      "code": "S02E11",
+      "title": "Fallout",
+      "airdate": "2020-01-07",
+      "airstamp": "2020-01-08T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E01",
+      "show": "Most Wanted",
+      "code": "S01E01",
+      "title": "Dopesick",
+      "airdate": "2020-01-07",
+      "airstamp": "2020-01-08T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4026,6 +4366,26 @@
       "note": ""
     },
     {
+      "id": "FBI S02E12",
+      "show": "FBI",
+      "code": "S02E12",
+      "title": "Hard Decisions",
+      "airdate": "2020-01-14",
+      "airstamp": "2020-01-15T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E02",
+      "show": "Most Wanted",
+      "code": "S01E02",
+      "title": "Defender",
+      "airdate": "2020-01-14",
+      "airstamp": "2020-01-15T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E11",
       "show": "Med",
       "code": "S05E11",
@@ -4052,6 +4412,26 @@
       "title": "43rd and Normal",
       "airdate": "2020-01-15",
       "airstamp": "2020-01-16T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E13",
+      "show": "FBI",
+      "code": "S02E13",
+      "title": "Payback",
+      "airdate": "2020-01-21",
+      "airstamp": "2020-01-22T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E03",
+      "show": "Most Wanted",
+      "code": "S01E03",
+      "title": "Hairtrigger",
+      "airdate": "2020-01-21",
+      "airstamp": "2020-01-22T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4086,6 +4466,26 @@
       "note": ""
     },
     {
+      "id": "FBI S02E14",
+      "show": "FBI",
+      "code": "S02E14",
+      "title": "Studio Gangster",
+      "airdate": "2020-01-28",
+      "airstamp": "2020-01-29T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E04",
+      "show": "Most Wanted",
+      "code": "S01E04",
+      "title": "Caesar",
+      "airdate": "2020-01-28",
+      "airstamp": "2020-01-29T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E13",
       "show": "Med",
       "code": "S05E13",
@@ -4116,6 +4516,26 @@
       "note": ""
     },
     {
+      "id": "FBI S02E15",
+      "show": "FBI",
+      "code": "S02E15",
+      "title": "Legacy",
+      "airdate": "2020-02-11",
+      "airstamp": "2020-02-12T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E05",
+      "show": "Most Wanted",
+      "code": "S01E05",
+      "title": "Invisible",
+      "airdate": "2020-02-11",
+      "airstamp": "2020-02-12T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E14",
       "show": "Med",
       "code": "S05E14",
@@ -4142,6 +4562,26 @@
       "title": "Center Mass",
       "airdate": "2020-02-12",
       "airstamp": "2020-02-13T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E16",
+      "show": "FBI",
+      "code": "S02E16",
+      "title": "Safe Room",
+      "airdate": "2020-02-18",
+      "airstamp": "2020-02-19T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E06",
+      "show": "Most Wanted",
+      "code": "S01E06",
+      "title": "Prophet",
+      "airdate": "2020-02-18",
+      "airstamp": "2020-02-19T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4208,6 +4648,36 @@
       "note": ""
     },
     {
+      "id": "FBI S02E17",
+      "show": "FBI",
+      "code": "S02E17",
+      "title": "Broken Promises",
+      "airdate": "2020-03-10",
+      "airstamp": "2020-03-11T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E07",
+      "show": "Most Wanted",
+      "code": "S01E07",
+      "title": "Ghosts",
+      "airdate": "2020-03-10",
+      "airstamp": "2020-03-11T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E08",
+      "show": "Most Wanted",
+      "code": "S01E08",
+      "title": "Predators",
+      "airdate": "2020-03-17",
+      "airstamp": "2020-03-18T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E17",
       "show": "Med",
       "code": "S05E17",
@@ -4234,6 +4704,26 @@
       "title": "Before the Fall",
       "airdate": "2020-03-18",
       "airstamp": "2020-03-19T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S02E18",
+      "show": "FBI",
+      "code": "S02E18",
+      "title": "American Dreams",
+      "airdate": "2020-03-24",
+      "airstamp": "2020-03-25T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E09",
+      "show": "Most Wanted",
+      "code": "S01E09",
+      "title": "Reveille",
+      "airdate": "2020-03-24",
+      "airstamp": "2020-03-25T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4268,6 +4758,26 @@
       "note": ""
     },
     {
+      "id": "FBI S02E19",
+      "show": "FBI",
+      "code": "S02E19",
+      "title": "Emotional Rescue",
+      "airdate": "2020-03-31",
+      "airstamp": "2020-04-01T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E10",
+      "show": "Most Wanted",
+      "code": "S01E10",
+      "title": "Silkworm",
+      "airdate": "2020-03-31",
+      "airstamp": "2020-04-01T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S05E19",
       "show": "Med",
       "code": "S05E19",
@@ -4294,6 +4804,26 @@
       "title": "Buried Secrets",
       "airdate": "2020-04-08",
       "airstamp": "2020-04-09T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E11",
+      "show": "Most Wanted",
+      "code": "S01E11",
+      "title": "Ironbound",
+      "airdate": "2020-04-14",
+      "airstamp": "2020-04-15T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E12",
+      "show": "Most Wanted",
+      "code": "S01E12",
+      "title": "Ride or Die",
+      "airdate": "2020-04-14",
+      "airstamp": "2020-04-15T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4328,6 +4858,26 @@
       "note": ""
     },
     {
+      "id": "Most Wanted S01E13",
+      "show": "Most Wanted",
+      "code": "S01E13",
+      "title": "Grudge",
+      "airdate": "2020-04-28",
+      "airstamp": "2020-04-29T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S01E14",
+      "show": "Most Wanted",
+      "code": "S01E14",
+      "title": "Getaway",
+      "airdate": "2020-05-05",
+      "airstamp": "2020-05-06T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S06E01",
       "show": "Med",
       "code": "S06E01",
@@ -4354,6 +4904,26 @@
       "title": "Fighting Ghosts",
       "airdate": "2020-11-11",
       "airstamp": "2020-11-12T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E01",
+      "show": "FBI",
+      "code": "S03E01",
+      "title": "Never Trust a Stranger",
+      "airdate": "2020-11-17",
+      "airstamp": "2020-11-18T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E01",
+      "show": "Most Wanted",
+      "code": "S02E01",
+      "title": "Rampage",
+      "airdate": "2020-11-17",
+      "airstamp": "2020-11-18T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4388,6 +4958,46 @@
       "note": ""
     },
     {
+      "id": "FBI S03E02",
+      "show": "FBI",
+      "code": "S03E02",
+      "title": "Unreasonable Doubt",
+      "airdate": "2020-11-24",
+      "airstamp": "2020-11-25T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E02",
+      "show": "Most Wanted",
+      "code": "S02E02",
+      "title": "Execute",
+      "airdate": "2020-11-24",
+      "airstamp": "2020-11-25T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E03",
+      "show": "FBI",
+      "code": "S03E03",
+      "title": "Liar's Poker",
+      "airdate": "2020-12-08",
+      "airstamp": "2020-12-09T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E03",
+      "show": "Most Wanted",
+      "code": "S02E03",
+      "title": "Deconflict",
+      "airdate": "2020-12-08",
+      "airstamp": "2020-12-09T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S06E03",
       "show": "Med",
       "code": "S06E03",
@@ -4414,6 +5024,46 @@
       "title": "Tender Age",
       "airdate": "2021-01-13",
       "airstamp": "2021-01-14T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E04",
+      "show": "Most Wanted",
+      "code": "S02E04",
+      "title": "Anonymous",
+      "airdate": "2021-01-19",
+      "airstamp": "2021-01-20T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E04",
+      "show": "FBI",
+      "code": "S03E04",
+      "title": "Crazy Love",
+      "airdate": "2021-01-24",
+      "airstamp": "2021-01-25T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E05",
+      "show": "FBI",
+      "code": "S03E05",
+      "title": "Clean Slate",
+      "airdate": "2021-01-26",
+      "airstamp": "2021-01-27T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E05",
+      "show": "Most Wanted",
+      "code": "S02E05",
+      "title": "The Line",
+      "airdate": "2021-01-26",
+      "airstamp": "2021-01-27T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4478,6 +5128,26 @@
       "note": ""
     },
     {
+      "id": "FBI S03E06",
+      "show": "FBI",
+      "code": "S03E06",
+      "title": "Uncovered",
+      "airdate": "2021-02-09",
+      "airstamp": "2021-02-10T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E06",
+      "show": "Most Wanted",
+      "code": "S02E06",
+      "title": "Dysfunction",
+      "airdate": "2021-02-09",
+      "airstamp": "2021-02-10T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S06E06",
       "show": "Med",
       "code": "S06E06",
@@ -4538,6 +5208,46 @@
       "note": ""
     },
     {
+      "id": "FBI S03E07",
+      "show": "FBI",
+      "code": "S03E07",
+      "title": "Discord",
+      "airdate": "2021-03-02",
+      "airstamp": "2021-03-03T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E07",
+      "show": "Most Wanted",
+      "code": "S02E07",
+      "title": "Winner",
+      "airdate": "2021-03-02",
+      "airstamp": "2021-03-03T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E08",
+      "show": "FBI",
+      "code": "S03E08",
+      "title": "Walk the Line",
+      "airdate": "2021-03-09",
+      "airstamp": "2021-03-10T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E08",
+      "show": "Most Wanted",
+      "code": "S02E08",
+      "title": "Vanished",
+      "airdate": "2021-03-09",
+      "airstamp": "2021-03-10T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S06E08",
       "show": "Med",
       "code": "S06E08",
@@ -4564,6 +5274,26 @@
       "title": "Protect and Serve",
       "airdate": "2021-03-10",
       "airstamp": "2021-03-11T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E09",
+      "show": "FBI",
+      "code": "S03E09",
+      "title": "Leverage",
+      "airdate": "2021-03-16",
+      "airstamp": "2021-03-17T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E09",
+      "show": "Most Wanted",
+      "code": "S02E09",
+      "title": "One-Zero",
+      "airdate": "2021-03-16",
+      "airstamp": "2021-03-17T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4628,6 +5358,26 @@
       "note": ""
     },
     {
+      "id": "FBI S03E10",
+      "show": "FBI",
+      "code": "S03E10",
+      "title": "Checks and Balances",
+      "airdate": "2021-04-06",
+      "airstamp": "2021-04-07T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E10",
+      "show": "Most Wanted",
+      "code": "S02E10",
+      "title": "Spiderwebs",
+      "airdate": "2021-04-06",
+      "airstamp": "2021-04-07T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S06E11",
       "show": "Med",
       "code": "S06E11",
@@ -4688,6 +5438,46 @@
       "note": ""
     },
     {
+      "id": "FBI S03E11",
+      "show": "FBI",
+      "code": "S03E11",
+      "title": "Brother's Keeper",
+      "airdate": "2021-04-27",
+      "airstamp": "2021-04-28T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E11",
+      "show": "Most Wanted",
+      "code": "S02E11",
+      "title": "Obstruction",
+      "airdate": "2021-04-27",
+      "airstamp": "2021-04-28T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E12",
+      "show": "FBI",
+      "code": "S03E12",
+      "title": "Fathers and Sons",
+      "airdate": "2021-05-04",
+      "airstamp": "2021-05-05T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E12",
+      "show": "Most Wanted",
+      "code": "S02E12",
+      "title": "Criminal Justice",
+      "airdate": "2021-05-04",
+      "airstamp": "2021-05-05T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S06E13",
       "show": "Med",
       "code": "S06E13",
@@ -4714,6 +5504,26 @@
       "title": "Trouble Dolls",
       "airdate": "2021-05-05",
       "airstamp": "2021-05-06T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E13",
+      "show": "FBI",
+      "code": "S03E13",
+      "title": "Short Squeeze",
+      "airdate": "2021-05-11",
+      "airstamp": "2021-05-12T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E13",
+      "show": "Most Wanted",
+      "code": "S02E13",
+      "title": "Toxic",
+      "airdate": "2021-05-11",
+      "airstamp": "2021-05-12T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4748,6 +5558,26 @@
       "note": ""
     },
     {
+      "id": "FBI S03E14",
+      "show": "FBI",
+      "code": "S03E14",
+      "title": "Trigger Effect",
+      "airdate": "2021-05-18",
+      "airstamp": "2021-05-19T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E14",
+      "show": "Most Wanted",
+      "code": "S02E14",
+      "title": "Hustler",
+      "airdate": "2021-05-18",
+      "airstamp": "2021-05-19T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S06E15",
       "show": "Med",
       "code": "S06E15",
@@ -4774,6 +5604,26 @@
       "title": "The Right Thing",
       "airdate": "2021-05-19",
       "airstamp": "2021-05-20T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S03E15",
+      "show": "FBI",
+      "code": "S03E15",
+      "title": "Straight Flush",
+      "airdate": "2021-05-25",
+      "airstamp": "2021-05-26T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S02E15",
+      "show": "Most Wanted",
+      "code": "S02E15",
+      "title": "Chattaboogie",
+      "airdate": "2021-05-25",
+      "airstamp": "2021-05-26T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4808,6 +5658,36 @@
       "note": ""
     },
     {
+      "id": "FBI S04E01",
+      "show": "FBI",
+      "code": "S04E01",
+      "title": "All That Glitters",
+      "airdate": "2021-09-21",
+      "airstamp": "2021-09-22T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E01",
+      "show": "Most Wanted",
+      "code": "S03E01",
+      "title": "Exposed",
+      "airdate": "2021-09-21",
+      "airstamp": "2021-09-22T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E01",
+      "show": "International",
+      "code": "S01E01",
+      "title": "Pilot",
+      "airdate": "2021-09-21",
+      "airstamp": "2021-09-22T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E01",
       "show": "Med",
       "code": "S07E01",
@@ -4834,6 +5714,36 @@
       "title": "Closure",
       "airdate": "2021-09-22",
       "airstamp": "2021-09-23T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E02",
+      "show": "FBI",
+      "code": "S04E02",
+      "title": "Hacktivist",
+      "airdate": "2021-09-28",
+      "airstamp": "2021-09-29T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E02",
+      "show": "International",
+      "code": "S01E02",
+      "title": "The Edge",
+      "airdate": "2021-09-28",
+      "airstamp": "2021-09-29T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E02",
+      "show": "Most Wanted",
+      "code": "S03E02",
+      "title": "Patriots",
+      "airdate": "2021-09-28",
+      "airstamp": "2021-09-29T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4868,6 +5778,36 @@
       "note": ""
     },
     {
+      "id": "FBI S04E03",
+      "show": "FBI",
+      "code": "S04E03",
+      "title": "Trauma",
+      "airdate": "2021-10-05",
+      "airstamp": "2021-10-06T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E03",
+      "show": "International",
+      "code": "S01E03",
+      "title": "Secrets as Weapons",
+      "airdate": "2021-10-05",
+      "airstamp": "2021-10-06T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E03",
+      "show": "Most Wanted",
+      "code": "S03E03",
+      "title": "Tough Love",
+      "airdate": "2021-10-05",
+      "airstamp": "2021-10-06T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E03",
       "show": "Med",
       "code": "S07E03",
@@ -4894,6 +5834,36 @@
       "title": "The One Next to Me",
       "airdate": "2021-10-06",
       "airstamp": "2021-10-07T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E04",
+      "show": "FBI",
+      "code": "S04E04",
+      "title": "Know Thyself",
+      "airdate": "2021-10-12",
+      "airstamp": "2021-10-13T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E04",
+      "show": "International",
+      "code": "S01E04",
+      "title": "American Optimism",
+      "airdate": "2021-10-12",
+      "airstamp": "2021-10-13T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E04",
+      "show": "Most Wanted",
+      "code": "S03E04",
+      "title": "Inherited",
+      "airdate": "2021-10-12",
+      "airstamp": "2021-10-13T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -4988,6 +5958,36 @@
       "note": ""
     },
     {
+      "id": "FBI S04E05",
+      "show": "FBI",
+      "code": "S04E05",
+      "title": "Charlotte's Web",
+      "airdate": "2021-11-02",
+      "airstamp": "2021-11-03T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E05",
+      "show": "International",
+      "code": "S01E05",
+      "title": "The Soul of Chess",
+      "airdate": "2021-11-02",
+      "airstamp": "2021-11-03T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E05",
+      "show": "Most Wanted",
+      "code": "S03E05",
+      "title": "Unhinged",
+      "airdate": "2021-11-02",
+      "airstamp": "2021-11-03T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E07",
       "show": "Med",
       "code": "S07E07",
@@ -5014,6 +6014,36 @@
       "title": "Trust Me",
       "airdate": "2021-11-03",
       "airstamp": "2021-11-04T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E06",
+      "show": "FBI",
+      "code": "S04E06",
+      "title": "Allegiance",
+      "airdate": "2021-11-09",
+      "airstamp": "2021-11-10T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E06",
+      "show": "International",
+      "code": "S01E06",
+      "title": "The Secrets She Knows",
+      "airdate": "2021-11-09",
+      "airstamp": "2021-11-10T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E06",
+      "show": "Most Wanted",
+      "code": "S03E06",
+      "title": "Lovesick",
+      "airdate": "2021-11-09",
+      "airstamp": "2021-11-10T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5048,6 +6078,66 @@
       "note": ""
     },
     {
+      "id": "FBI S04E07",
+      "show": "FBI",
+      "code": "S04E07",
+      "title": "Gone Baby Gone",
+      "airdate": "2021-11-16",
+      "airstamp": "2021-11-17T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E07",
+      "show": "International",
+      "code": "S01E07",
+      "title": "Trying to Grab Smoke",
+      "airdate": "2021-11-16",
+      "airstamp": "2021-11-17T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E07",
+      "show": "Most Wanted",
+      "code": "S03E07",
+      "title": "Gladiator",
+      "airdate": "2021-11-16",
+      "airstamp": "2021-11-17T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E08",
+      "show": "FBI",
+      "code": "S04E08",
+      "title": "Fire and Rain",
+      "airdate": "2021-12-07",
+      "airstamp": "2021-12-08T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E08",
+      "show": "International",
+      "code": "S01E08",
+      "title": "Voice of the People",
+      "airdate": "2021-12-07",
+      "airstamp": "2021-12-08T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E08",
+      "show": "Most Wanted",
+      "code": "S03E08",
+      "title": "Sport of Kings",
+      "airdate": "2021-12-07",
+      "airstamp": "2021-12-08T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E09",
       "show": "Med",
       "code": "S07E09",
@@ -5078,6 +6168,56 @@
       "note": ""
     },
     {
+      "id": "FBI S04E09",
+      "show": "FBI",
+      "code": "S04E09",
+      "title": "Unfinished Business",
+      "airdate": "2021-12-14",
+      "airstamp": "2021-12-15T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E09",
+      "show": "Most Wanted",
+      "code": "S03E09",
+      "title": "Run-Hide-Fight",
+      "airdate": "2021-12-14",
+      "airstamp": "2021-12-15T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E10",
+      "show": "FBI",
+      "code": "S04E10",
+      "title": "Fostered",
+      "airdate": "2022-01-04",
+      "airstamp": "2022-01-05T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E09",
+      "show": "International",
+      "code": "S01E09",
+      "title": "One Kind of Madman",
+      "airdate": "2022-01-04",
+      "airstamp": "2022-01-05T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E10",
+      "show": "Most Wanted",
+      "code": "S03E10",
+      "title": "Incendiary",
+      "airdate": "2022-01-04",
+      "airstamp": "2022-01-05T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E10",
       "show": "Med",
       "code": "S07E10",
@@ -5104,6 +6244,36 @@
       "title": "Home Safe",
       "airdate": "2022-01-05",
       "airstamp": "2022-01-06T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E11",
+      "show": "FBI",
+      "code": "S04E11",
+      "title": "Grief",
+      "airdate": "2022-01-11",
+      "airstamp": "2022-01-12T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E10",
+      "show": "International",
+      "code": "S01E10",
+      "title": "Close to the Sun",
+      "airdate": "2022-01-11",
+      "airstamp": "2022-01-12T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E11",
+      "show": "Most Wanted",
+      "code": "S03E11",
+      "title": "Hunter",
+      "airdate": "2022-01-11",
+      "airstamp": "2022-01-12T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5168,6 +6338,66 @@
       "note": ""
     },
     {
+      "id": "FBI S04E12",
+      "show": "FBI",
+      "code": "S04E12",
+      "title": "Under Pressure",
+      "airdate": "2022-02-01",
+      "airstamp": "2022-02-02T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E11",
+      "show": "International",
+      "code": "S01E11",
+      "title": "Chew Toy",
+      "airdate": "2022-02-01",
+      "airstamp": "2022-02-02T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E12",
+      "show": "Most Wanted",
+      "code": "S03E12",
+      "title": "El Píncho",
+      "airdate": "2022-02-01",
+      "airstamp": "2022-02-02T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E13",
+      "show": "FBI",
+      "code": "S04E13",
+      "title": "Pride and Prejudice",
+      "airdate": "2022-02-22",
+      "airstamp": "2022-02-23T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E12",
+      "show": "International",
+      "code": "S01E12",
+      "title": "One Point One Million Followers",
+      "airdate": "2022-02-22",
+      "airstamp": "2022-02-23T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E13",
+      "show": "Most Wanted",
+      "code": "S03E13",
+      "title": "Overlooked",
+      "airdate": "2022-02-22",
+      "airstamp": "2022-02-23T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E13",
       "show": "Med",
       "code": "S07E13",
@@ -5224,6 +6454,36 @@
       "title": "Blood Relation",
       "airdate": "2022-03-02",
       "airstamp": "2022-03-03T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E14",
+      "show": "FBI",
+      "code": "S04E14",
+      "title": "Ambition",
+      "airdate": "2022-03-08",
+      "airstamp": "2022-03-09T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E13",
+      "show": "International",
+      "code": "S01E13",
+      "title": "Snakes",
+      "airdate": "2022-03-08",
+      "airstamp": "2022-03-09T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E14",
+      "show": "Most Wanted",
+      "code": "S03E14",
+      "title": "Shattered",
+      "airdate": "2022-03-08",
+      "airstamp": "2022-03-09T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5288,6 +6548,66 @@
       "note": ""
     },
     {
+      "id": "FBI S04E15",
+      "show": "FBI",
+      "code": "S04E15",
+      "title": "Scar Tissue",
+      "airdate": "2022-03-22",
+      "airstamp": "2022-03-23T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E14",
+      "show": "International",
+      "code": "S01E14",
+      "title": "The Kill List",
+      "airdate": "2022-03-22",
+      "airstamp": "2022-03-23T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E15",
+      "show": "Most Wanted",
+      "code": "S03E15",
+      "title": "Incel",
+      "airdate": "2022-03-22",
+      "airstamp": "2022-03-23T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E16",
+      "show": "FBI",
+      "code": "S04E16",
+      "title": "Protective Details",
+      "airdate": "2022-03-29",
+      "airstamp": "2022-03-30T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E15",
+      "show": "International",
+      "code": "S01E15",
+      "title": "Shouldn't Have Left Her",
+      "airdate": "2022-03-29",
+      "airstamp": "2022-03-30T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E16",
+      "show": "Most Wanted",
+      "code": "S03E16",
+      "title": "Decriminalized",
+      "airdate": "2022-03-29",
+      "airstamp": "2022-03-30T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E17",
       "show": "Med",
       "code": "S07E17",
@@ -5314,6 +6634,36 @@
       "title": "Adrift",
       "airdate": "2022-04-06",
       "airstamp": "2022-04-07T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E17",
+      "show": "FBI",
+      "code": "S04E17",
+      "title": "One Night Stand",
+      "airdate": "2022-04-12",
+      "airstamp": "2022-04-13T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E16",
+      "show": "International",
+      "code": "S01E16",
+      "title": "Left of Boom",
+      "airdate": "2022-04-12",
+      "airstamp": "2022-04-13T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E17",
+      "show": "Most Wanted",
+      "code": "S03E17",
+      "title": "Covenant",
+      "airdate": "2022-04-12",
+      "airstamp": "2022-04-13T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5348,6 +6698,36 @@
       "note": ""
     },
     {
+      "id": "FBI S04E18",
+      "show": "FBI",
+      "code": "S04E18",
+      "title": "Fear Nothing",
+      "airdate": "2022-04-19",
+      "airstamp": "2022-04-20T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E17",
+      "show": "International",
+      "code": "S01E17",
+      "title": "Uprooting",
+      "airdate": "2022-04-19",
+      "airstamp": "2022-04-20T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E18",
+      "show": "Most Wanted",
+      "code": "S03E18",
+      "title": "Reaper",
+      "airdate": "2022-04-19",
+      "airstamp": "2022-04-20T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E19",
       "show": "Med",
       "code": "S07E19",
@@ -5374,6 +6754,66 @@
       "title": "Fool's Gold",
       "airdate": "2022-04-20",
       "airstamp": "2022-04-21T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E19",
+      "show": "FBI",
+      "code": "S04E19",
+      "title": "Face Off",
+      "airdate": "2022-04-26",
+      "airstamp": "2022-04-27T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E18",
+      "show": "International",
+      "code": "S01E18",
+      "title": "On These Waters",
+      "airdate": "2022-04-26",
+      "airstamp": "2022-04-27T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E19",
+      "show": "Most Wanted",
+      "code": "S03E19",
+      "title": "Whack Job",
+      "airdate": "2022-04-26",
+      "airstamp": "2022-04-27T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S04E20",
+      "show": "FBI",
+      "code": "S04E20",
+      "title": "Ghost from the Past",
+      "airdate": "2022-05-10",
+      "airstamp": "2022-05-11T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E19",
+      "show": "International",
+      "code": "S01E19",
+      "title": "Get That Revolution Started",
+      "airdate": "2022-05-10",
+      "airstamp": "2022-05-11T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E20",
+      "show": "Most Wanted",
+      "code": "S03E20",
+      "title": "Greatest Hits",
+      "airdate": "2022-05-10",
+      "airstamp": "2022-05-11T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5408,6 +6848,36 @@
       "note": ""
     },
     {
+      "id": "FBI S04E21",
+      "show": "FBI",
+      "code": "S04E21",
+      "title": "Kayla",
+      "airdate": "2022-05-17",
+      "airstamp": "2022-05-18T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E20",
+      "show": "International",
+      "code": "S01E20",
+      "title": "Black Penguin",
+      "airdate": "2022-05-17",
+      "airstamp": "2022-05-18T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E21",
+      "show": "Most Wanted",
+      "code": "S03E21",
+      "title": "Inheritance",
+      "airdate": "2022-05-17",
+      "airstamp": "2022-05-18T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S07E21",
       "show": "Med",
       "code": "S07E21",
@@ -5434,6 +6904,26 @@
       "title": "House of Cards",
       "airdate": "2022-05-18",
       "airstamp": "2022-05-19T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S01E21",
+      "show": "International",
+      "code": "S01E21",
+      "title": "Crestfallen",
+      "airdate": "2022-05-24",
+      "airstamp": "2022-05-25T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S03E22",
+      "show": "Most Wanted",
+      "code": "S03E22",
+      "title": "A Man Without a Country",
+      "airdate": "2022-05-24",
+      "airstamp": "2022-05-25T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5468,6 +6958,36 @@
       "note": ""
     },
     {
+      "id": "FBI S05E01",
+      "show": "FBI",
+      "code": "S05E01",
+      "title": "Hero's Journey",
+      "airdate": "2022-09-20",
+      "airstamp": "2022-09-21T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E01",
+      "show": "International",
+      "code": "S02E01",
+      "title": "Unburdened",
+      "airdate": "2022-09-20",
+      "airstamp": "2022-09-21T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E01",
+      "show": "Most Wanted",
+      "code": "S04E01",
+      "title": "Iron Pipeline",
+      "airdate": "2022-09-20",
+      "airstamp": "2022-09-21T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E01",
       "show": "Med",
       "code": "S08E01",
@@ -5494,6 +7014,36 @@
       "title": "Let It Bleed",
       "airdate": "2022-09-21",
       "airstamp": "2022-09-22T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E02",
+      "show": "FBI",
+      "code": "S05E02",
+      "title": "Love Is Blind",
+      "airdate": "2022-09-27",
+      "airstamp": "2022-09-28T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E02",
+      "show": "International",
+      "code": "S02E02",
+      "title": "Don't Say Her Name Again",
+      "airdate": "2022-09-27",
+      "airstamp": "2022-09-28T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E02",
+      "show": "Most Wanted",
+      "code": "S04E02",
+      "title": "Taxman",
+      "airdate": "2022-09-27",
+      "airstamp": "2022-09-28T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5528,6 +7078,36 @@
       "note": ""
     },
     {
+      "id": "FBI S05E03",
+      "show": "FBI",
+      "code": "S05E03",
+      "title": "Prodigal Son",
+      "airdate": "2022-10-04",
+      "airstamp": "2022-10-05T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E03",
+      "show": "International",
+      "code": "S02E03",
+      "title": "Money is Meaningless",
+      "airdate": "2022-10-04",
+      "airstamp": "2022-10-05T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E03",
+      "show": "Most Wanted",
+      "code": "S04E03",
+      "title": "Succession",
+      "airdate": "2022-10-04",
+      "airstamp": "2022-10-05T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E03",
       "show": "Med",
       "code": "S08E03",
@@ -5558,6 +7138,36 @@
       "note": ""
     },
     {
+      "id": "FBI S05E04",
+      "show": "FBI",
+      "code": "S05E04",
+      "title": "Victim",
+      "airdate": "2022-10-11",
+      "airstamp": "2022-10-12T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E04",
+      "show": "International",
+      "code": "S02E04",
+      "title": "Copper Pots and Daggers",
+      "airdate": "2022-10-11",
+      "airstamp": "2022-10-12T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E04",
+      "show": "Most Wanted",
+      "code": "S04E04",
+      "title": "Gold Diggers",
+      "airdate": "2022-10-11",
+      "airstamp": "2022-10-12T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E04",
       "show": "Med",
       "code": "S08E04",
@@ -5584,6 +7194,36 @@
       "title": "Dónde Vives",
       "airdate": "2022-10-12",
       "airstamp": "2022-10-13T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E05",
+      "show": "FBI",
+      "code": "S05E05",
+      "title": "Flopped Cop",
+      "airdate": "2022-10-18",
+      "airstamp": "2022-10-19T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E05",
+      "show": "International",
+      "code": "S02E05",
+      "title": "Yesterday's Miracle",
+      "airdate": "2022-10-18",
+      "airstamp": "2022-10-19T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E05",
+      "show": "Most Wanted",
+      "code": "S04E05",
+      "title": "Chains",
+      "airdate": "2022-10-18",
+      "airstamp": "2022-10-19T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5648,6 +7288,16 @@
       "note": ""
     },
     {
+      "id": "FBI S05E06",
+      "show": "FBI",
+      "code": "S05E06",
+      "title": "Double Bind",
+      "airdate": "2022-11-06",
+      "airstamp": "2022-11-07T01:30:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E07",
       "show": "Med",
       "code": "S08E07",
@@ -5674,6 +7324,36 @@
       "title": "Into the Deep",
       "airdate": "2022-11-09",
       "airstamp": "2022-11-10T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E07",
+      "show": "FBI",
+      "code": "S05E07",
+      "title": "Ready or Not",
+      "airdate": "2022-11-15",
+      "airstamp": "2022-11-16T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E06",
+      "show": "International",
+      "code": "S02E06",
+      "title": "Call It Anarchy",
+      "airdate": "2022-11-15",
+      "airstamp": "2022-11-16T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E06",
+      "show": "Most Wanted",
+      "code": "S04E06",
+      "title": "Patent Pending",
+      "airdate": "2022-11-15",
+      "airstamp": "2022-11-16T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5708,6 +7388,36 @@
       "note": ""
     },
     {
+      "id": "FBI S05E08",
+      "show": "FBI",
+      "code": "S05E08",
+      "title": "Into the Fire",
+      "airdate": "2022-11-22",
+      "airstamp": "2022-11-23T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E07",
+      "show": "International",
+      "code": "S02E07",
+      "title": "A Proven Liar",
+      "airdate": "2022-11-22",
+      "airstamp": "2022-11-23T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E07",
+      "show": "Most Wanted",
+      "code": "S04E07",
+      "title": "Karma",
+      "airdate": "2022-11-22",
+      "airstamp": "2022-11-23T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E09",
       "show": "Med",
       "code": "S08E09",
@@ -5738,6 +7448,66 @@
       "note": ""
     },
     {
+      "id": "FBI S05E09",
+      "show": "FBI",
+      "code": "S05E09",
+      "title": "Fortunate Son",
+      "airdate": "2022-12-13",
+      "airstamp": "2022-12-14T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E08",
+      "show": "International",
+      "code": "S02E08",
+      "title": "Hail Mary",
+      "airdate": "2022-12-13",
+      "airstamp": "2022-12-14T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E08",
+      "show": "Most Wanted",
+      "code": "S04E08",
+      "title": "Appeal",
+      "airdate": "2022-12-13",
+      "airstamp": "2022-12-14T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E10",
+      "show": "FBI",
+      "code": "S05E10",
+      "title": "Second Life",
+      "airdate": "2023-01-03",
+      "airstamp": "2023-01-04T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E09",
+      "show": "International",
+      "code": "S02E09",
+      "title": "Wheelman",
+      "airdate": "2023-01-03",
+      "airstamp": "2023-01-04T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E09",
+      "show": "Most Wanted",
+      "code": "S04E09",
+      "title": "Processed",
+      "airdate": "2023-01-03",
+      "airstamp": "2023-01-04T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E10",
       "show": "Med",
       "code": "S08E10",
@@ -5764,6 +7534,36 @@
       "title": "This Job",
       "airdate": "2023-01-04",
       "airstamp": "2023-01-05T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E11",
+      "show": "FBI",
+      "code": "S05E11",
+      "title": "Heroes",
+      "airdate": "2023-01-10",
+      "airstamp": "2023-01-11T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E10",
+      "show": "International",
+      "code": "S02E10",
+      "title": "BHITW",
+      "airdate": "2023-01-10",
+      "airstamp": "2023-01-11T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E10",
+      "show": "Most Wanted",
+      "code": "S04E10",
+      "title": "False Flag",
+      "airdate": "2023-01-10",
+      "airstamp": "2023-01-11T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5828,6 +7628,66 @@
       "note": ""
     },
     {
+      "id": "FBI S05E12",
+      "show": "FBI",
+      "code": "S05E12",
+      "title": "Breakdown",
+      "airdate": "2023-01-24",
+      "airstamp": "2023-01-25T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E11",
+      "show": "International",
+      "code": "S02E11",
+      "title": "Someone She Knew",
+      "airdate": "2023-01-24",
+      "airstamp": "2023-01-25T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E11",
+      "show": "Most Wanted",
+      "code": "S04E11",
+      "title": "Crypto Wars",
+      "airdate": "2023-01-24",
+      "airstamp": "2023-01-25T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E13",
+      "show": "FBI",
+      "code": "S05E13",
+      "title": "Protégé",
+      "airdate": "2023-02-14",
+      "airstamp": "2023-02-15T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E12",
+      "show": "International",
+      "code": "S02E12",
+      "title": "Glimmers and Ghosts",
+      "airdate": "2023-02-14",
+      "airstamp": "2023-02-15T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E12",
+      "show": "Most Wanted",
+      "code": "S04E12",
+      "title": "Black Mirror",
+      "airdate": "2023-02-14",
+      "airstamp": "2023-02-15T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E13",
       "show": "Med",
       "code": "S08E13",
@@ -5854,6 +7714,36 @@
       "title": "The Ghost in You",
       "airdate": "2023-02-15",
       "airstamp": "2023-02-16T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E14",
+      "show": "FBI",
+      "code": "S05E14",
+      "title": "Money for Nothing",
+      "airdate": "2023-02-21",
+      "airstamp": "2023-02-22T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E13",
+      "show": "International",
+      "code": "S02E13",
+      "title": "Indefensible",
+      "airdate": "2023-02-21",
+      "airstamp": "2023-02-22T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E13",
+      "show": "Most Wanted",
+      "code": "S04E13",
+      "title": "Transaction",
+      "airdate": "2023-02-21",
+      "airstamp": "2023-02-22T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5888,6 +7778,36 @@
       "note": ""
     },
     {
+      "id": "FBI S05E15",
+      "show": "FBI",
+      "code": "S05E15",
+      "title": "The Lies We Tell",
+      "airdate": "2023-02-28",
+      "airstamp": "2023-03-01T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E14",
+      "show": "International",
+      "code": "S02E14",
+      "title": "He Who Speaks Dies",
+      "airdate": "2023-02-28",
+      "airstamp": "2023-03-01T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E14",
+      "show": "Most Wanted",
+      "code": "S04E14",
+      "title": "Wanted: America",
+      "airdate": "2023-02-28",
+      "airstamp": "2023-03-01T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E15",
       "show": "Med",
       "code": "S08E15",
@@ -5914,6 +7834,36 @@
       "title": "Blood and Honor",
       "airdate": "2023-03-01",
       "airstamp": "2023-03-02T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E16",
+      "show": "FBI",
+      "code": "S05E16",
+      "title": "Family First",
+      "airdate": "2023-03-14",
+      "airstamp": "2023-03-15T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E15",
+      "show": "International",
+      "code": "S02E15",
+      "title": "Trust",
+      "airdate": "2023-03-14",
+      "airstamp": "2023-03-15T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E15",
+      "show": "Most Wanted",
+      "code": "S04E15",
+      "title": "Double Fault",
+      "airdate": "2023-03-14",
+      "airstamp": "2023-03-15T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -5978,6 +7928,36 @@
       "note": ""
     },
     {
+      "id": "International S02E16",
+      "show": "International",
+      "code": "S02E16",
+      "title": "Imminent Threat – Part One",
+      "airdate": "2023-04-04",
+      "airstamp": "2023-04-05T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E17",
+      "show": "FBI",
+      "code": "S05E17",
+      "title": "Imminent Threat – Part Two",
+      "airdate": "2023-04-04",
+      "airstamp": "2023-04-05T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E16",
+      "show": "Most Wanted",
+      "code": "S04E16",
+      "title": "Imminent Threat – Part Three",
+      "airdate": "2023-04-04",
+      "airstamp": "2023-04-05T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E18",
       "show": "Med",
       "code": "S08E18",
@@ -6004,6 +7984,96 @@
       "title": "You Only Die Twice",
       "airdate": "2023-04-05",
       "airstamp": "2023-04-06T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E18",
+      "show": "FBI",
+      "code": "S05E18",
+      "title": "Obligation",
+      "airdate": "2023-04-11",
+      "airstamp": "2023-04-12T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E17",
+      "show": "International",
+      "code": "S02E17",
+      "title": "Jealous Mistress",
+      "airdate": "2023-04-11",
+      "airstamp": "2023-04-12T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E17",
+      "show": "Most Wanted",
+      "code": "S04E17",
+      "title": "The Miseducation of Metcalf 2",
+      "airdate": "2023-04-11",
+      "airstamp": "2023-04-12T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E19",
+      "show": "FBI",
+      "code": "S05E19",
+      "title": "Sins of the Past",
+      "airdate": "2023-04-18",
+      "airstamp": "2023-04-19T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E18",
+      "show": "International",
+      "code": "S02E18",
+      "title": "Blood Feud",
+      "airdate": "2023-04-18",
+      "airstamp": "2023-04-19T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E18",
+      "show": "Most Wanted",
+      "code": "S04E18",
+      "title": "Rangeland",
+      "airdate": "2023-04-18",
+      "airstamp": "2023-04-19T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E20",
+      "show": "FBI",
+      "code": "S05E20",
+      "title": "Sisterhood",
+      "airdate": "2023-04-25",
+      "airstamp": "2023-04-26T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E19",
+      "show": "International",
+      "code": "S02E19",
+      "title": "Dead Sprint",
+      "airdate": "2023-04-25",
+      "airstamp": "2023-04-26T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E19",
+      "show": "Most Wanted",
+      "code": "S04E19",
+      "title": "Bad Seed",
+      "airdate": "2023-04-25",
+      "airstamp": "2023-04-26T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6038,6 +8108,36 @@
       "note": ""
     },
     {
+      "id": "FBI S05E21",
+      "show": "FBI",
+      "code": "S05E21",
+      "title": "Privilege",
+      "airdate": "2023-05-09",
+      "airstamp": "2023-05-10T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E20",
+      "show": "International",
+      "code": "S02E20",
+      "title": "A Tradition of Secrets",
+      "airdate": "2023-05-09",
+      "airstamp": "2023-05-10T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E20",
+      "show": "Most Wanted",
+      "code": "S04E20",
+      "title": "These Walls",
+      "airdate": "2023-05-09",
+      "airstamp": "2023-05-10T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E20",
       "show": "Med",
       "code": "S08E20",
@@ -6068,6 +8168,36 @@
       "note": ""
     },
     {
+      "id": "FBI S05E22",
+      "show": "FBI",
+      "code": "S05E22",
+      "title": "Torn",
+      "airdate": "2023-05-16",
+      "airstamp": "2023-05-17T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E21",
+      "show": "International",
+      "code": "S02E21",
+      "title": "Fed to the Sharks",
+      "airdate": "2023-05-16",
+      "airstamp": "2023-05-17T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E21",
+      "show": "Most Wanted",
+      "code": "S04E21",
+      "title": "Clean House",
+      "airdate": "2023-05-16",
+      "airstamp": "2023-05-17T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S08E21",
       "show": "Med",
       "code": "S08E21",
@@ -6094,6 +8224,36 @@
       "title": "New Life",
       "airdate": "2023-05-17",
       "airstamp": "2023-05-18T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S05E23",
+      "show": "FBI",
+      "code": "S05E23",
+      "title": "God Complex",
+      "airdate": "2023-05-23",
+      "airstamp": "2023-05-24T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S02E22",
+      "show": "International",
+      "code": "S02E22",
+      "title": "Fencing the Mona Lisa",
+      "airdate": "2023-05-23",
+      "airstamp": "2023-05-24T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S04E22",
+      "show": "Most Wanted",
+      "code": "S04E22",
+      "title": "Heaven Falling",
+      "airdate": "2023-05-23",
+      "airstamp": "2023-05-24T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6248,6 +8408,66 @@
       "note": ""
     },
     {
+      "id": "FBI S06E01",
+      "show": "FBI",
+      "code": "S06E01",
+      "title": "All the Rage",
+      "airdate": "2024-02-13",
+      "airstamp": "2024-02-14T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E01",
+      "show": "International",
+      "code": "S03E01",
+      "title": "June",
+      "airdate": "2024-02-13",
+      "airstamp": "2024-02-14T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E01",
+      "show": "Most Wanted",
+      "code": "S05E01",
+      "title": "Above & Beyond",
+      "airdate": "2024-02-13",
+      "airstamp": "2024-02-14T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S06E02",
+      "show": "FBI",
+      "code": "S06E02",
+      "title": "Remorse",
+      "airdate": "2024-02-20",
+      "airstamp": "2024-02-21T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E02",
+      "show": "International",
+      "code": "S03E02",
+      "title": "The Last Stop",
+      "airdate": "2024-02-20",
+      "airstamp": "2024-02-21T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E02",
+      "show": "Most Wanted",
+      "code": "S05E02",
+      "title": "Footsteps",
+      "airdate": "2024-02-20",
+      "airstamp": "2024-02-21T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S09E05",
       "show": "Med",
       "code": "S09E05",
@@ -6274,6 +8494,36 @@
       "title": "Split Second",
       "airdate": "2024-02-21",
       "airstamp": "2024-02-22T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S06E03",
+      "show": "FBI",
+      "code": "S06E03",
+      "title": "Stay in Your Lane",
+      "airdate": "2024-02-27",
+      "airstamp": "2024-02-28T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E03",
+      "show": "International",
+      "code": "S03E03",
+      "title": "Magpie",
+      "airdate": "2024-02-27",
+      "airstamp": "2024-02-28T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E03",
+      "show": "Most Wanted",
+      "code": "S05E03",
+      "title": "Ghost in The Machine",
+      "airdate": "2024-02-27",
+      "airstamp": "2024-02-28T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6308,6 +8558,66 @@
       "note": ""
     },
     {
+      "id": "FBI S06E04",
+      "show": "FBI",
+      "code": "S06E04",
+      "title": "Creating a Monster",
+      "airdate": "2024-03-12",
+      "airstamp": "2024-03-13T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E04",
+      "show": "International",
+      "code": "S03E04",
+      "title": "Cowboy Behavior",
+      "airdate": "2024-03-12",
+      "airstamp": "2024-03-13T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E04",
+      "show": "Most Wanted",
+      "code": "S05E04",
+      "title": "Hollow",
+      "airdate": "2024-03-12",
+      "airstamp": "2024-03-13T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S06E05",
+      "show": "FBI",
+      "code": "S06E05",
+      "title": "Sacrifice",
+      "airdate": "2024-03-19",
+      "airstamp": "2024-03-20T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E05",
+      "show": "International",
+      "code": "S03E05",
+      "title": "Death by Inches",
+      "airdate": "2024-03-19",
+      "airstamp": "2024-03-20T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E05",
+      "show": "Most Wanted",
+      "code": "S05E05",
+      "title": "Desperate",
+      "airdate": "2024-03-19",
+      "airstamp": "2024-03-20T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S09E07",
       "show": "Med",
       "code": "S09E07",
@@ -6334,6 +8644,36 @@
       "title": "The Living and the Dead",
       "airdate": "2024-03-20",
       "airstamp": "2024-03-21T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S06E06",
+      "show": "FBI",
+      "code": "S06E06",
+      "title": "Unforeseen",
+      "airdate": "2024-03-26",
+      "airstamp": "2024-03-27T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E06",
+      "show": "International",
+      "code": "S03E06",
+      "title": "Fire Starter",
+      "airdate": "2024-03-26",
+      "airstamp": "2024-03-27T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E06",
+      "show": "Most Wanted",
+      "code": "S05E06",
+      "title": "Fouled Out",
+      "airdate": "2024-03-26",
+      "airstamp": "2024-03-27T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6368,6 +8708,36 @@
       "note": ""
     },
     {
+      "id": "FBI S06E07",
+      "show": "FBI",
+      "code": "S06E07",
+      "title": "Behind the Veil",
+      "airdate": "2024-04-02",
+      "airstamp": "2024-04-03T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E07",
+      "show": "International",
+      "code": "S03E07",
+      "title": "Andiamo!",
+      "airdate": "2024-04-02",
+      "airstamp": "2024-04-03T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E07",
+      "show": "Most Wanted",
+      "code": "S05E07",
+      "title": "Rendition",
+      "airdate": "2024-04-02",
+      "airstamp": "2024-04-03T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S09E09",
       "show": "Med",
       "code": "S09E09",
@@ -6394,6 +8764,96 @@
       "title": "Somos Uno",
       "airdate": "2024-04-03",
       "airstamp": "2024-04-04T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S06E08",
+      "show": "FBI",
+      "code": "S06E08",
+      "title": "Phantom",
+      "airdate": "2024-04-09",
+      "airstamp": "2024-04-10T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E08",
+      "show": "International",
+      "code": "S03E08",
+      "title": "Remove the Compromise",
+      "airdate": "2024-04-09",
+      "airstamp": "2024-04-10T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E08",
+      "show": "Most Wanted",
+      "code": "S05E08",
+      "title": "Supply Chain",
+      "airdate": "2024-04-09",
+      "airstamp": "2024-04-10T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S06E09",
+      "show": "FBI",
+      "code": "S06E09",
+      "title": "Best Laid Plans",
+      "airdate": "2024-04-16",
+      "airstamp": "2024-04-17T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E09",
+      "show": "International",
+      "code": "S03E09",
+      "title": "Rules of Blackjack",
+      "airdate": "2024-04-16",
+      "airstamp": "2024-04-17T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E09",
+      "show": "Most Wanted",
+      "code": "S05E09",
+      "title": "The Return",
+      "airdate": "2024-04-16",
+      "airstamp": "2024-04-17T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S06E10",
+      "show": "FBI",
+      "code": "S06E10",
+      "title": "Family Affair",
+      "airdate": "2024-04-23",
+      "airstamp": "2024-04-24T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E10",
+      "show": "International",
+      "code": "S03E10",
+      "title": "Red Light",
+      "airdate": "2024-04-23",
+      "airstamp": "2024-04-24T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E10",
+      "show": "Most Wanted",
+      "code": "S05E10",
+      "title": "Bonne Terre",
+      "airdate": "2024-04-23",
+      "airstamp": "2024-04-24T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6428,6 +8888,36 @@
       "note": ""
     },
     {
+      "id": "FBI S06E11",
+      "show": "FBI",
+      "code": "S06E11",
+      "title": "No One Left Behind",
+      "airdate": "2024-05-07",
+      "airstamp": "2024-05-08T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E11",
+      "show": "International",
+      "code": "S03E11",
+      "title": "Touts",
+      "airdate": "2024-05-07",
+      "airstamp": "2024-05-08T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E11",
+      "show": "Most Wanted",
+      "code": "S05E11",
+      "title": "Radio Silence",
+      "airdate": "2024-05-07",
+      "airstamp": "2024-05-08T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S09E11",
       "show": "Med",
       "code": "S09E11",
@@ -6458,6 +8948,36 @@
       "note": ""
     },
     {
+      "id": "FBI S06E12",
+      "show": "FBI",
+      "code": "S06E12",
+      "title": "Consequences",
+      "airdate": "2024-05-14",
+      "airstamp": "2024-05-15T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E12",
+      "show": "International",
+      "code": "S03E12",
+      "title": "Gift",
+      "airdate": "2024-05-14",
+      "airstamp": "2024-05-15T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E12",
+      "show": "Most Wanted",
+      "code": "S05E12",
+      "title": "Derby Day",
+      "airdate": "2024-05-14",
+      "airstamp": "2024-05-15T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S09E12",
       "show": "Med",
       "code": "S09E12",
@@ -6484,6 +9004,36 @@
       "title": "Inventory",
       "airdate": "2024-05-15",
       "airstamp": "2024-05-16T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S06E13",
+      "show": "FBI",
+      "code": "S06E13",
+      "title": "Ring of Fire",
+      "airdate": "2024-05-21",
+      "airstamp": "2024-05-22T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S03E13",
+      "show": "International",
+      "code": "S03E13",
+      "title": "Tuxhorn",
+      "airdate": "2024-05-21",
+      "airstamp": "2024-05-22T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S05E13",
+      "show": "Most Wanted",
+      "code": "S05E13",
+      "title": "Powderfinger",
+      "airdate": "2024-05-21",
+      "airstamp": "2024-05-22T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6608,6 +9158,36 @@
       "note": ""
     },
     {
+      "id": "FBI S07E01",
+      "show": "FBI",
+      "code": "S07E01",
+      "title": "Abandoned",
+      "airdate": "2024-10-15",
+      "airstamp": "2024-10-16T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E01",
+      "show": "International",
+      "code": "S04E01",
+      "title": "A Leader, Not a Tourist",
+      "airdate": "2024-10-15",
+      "airstamp": "2024-10-16T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E01",
+      "show": "Most Wanted",
+      "code": "S06E01",
+      "title": "Aquarium Drinker",
+      "airdate": "2024-10-15",
+      "airstamp": "2024-10-16T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E04",
       "show": "Med",
       "code": "S10E04",
@@ -6634,6 +9214,36 @@
       "title": "The After",
       "airdate": "2024-10-16",
       "airstamp": "2024-10-17T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E02",
+      "show": "FBI",
+      "code": "S07E02",
+      "title": "Trusted",
+      "airdate": "2024-10-22",
+      "airstamp": "2024-10-23T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E02",
+      "show": "International",
+      "code": "S04E02",
+      "title": "The Other Hard Part",
+      "airdate": "2024-10-22",
+      "airstamp": "2024-10-23T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E02",
+      "show": "Most Wanted",
+      "code": "S06E02",
+      "title": "Varsity Blues",
+      "airdate": "2024-10-22",
+      "airstamp": "2024-10-23T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6668,6 +9278,36 @@
       "note": ""
     },
     {
+      "id": "FBI S07E03",
+      "show": "FBI",
+      "code": "S07E03",
+      "title": "Détente",
+      "airdate": "2024-10-29",
+      "airstamp": "2024-10-30T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E03",
+      "show": "International",
+      "code": "S04E03",
+      "title": "Nothing Sudden About It",
+      "airdate": "2024-10-29",
+      "airstamp": "2024-10-30T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E03",
+      "show": "Most Wanted",
+      "code": "S06E03",
+      "title": "White Buffalo",
+      "airdate": "2024-10-29",
+      "airstamp": "2024-10-30T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E06",
       "show": "Med",
       "code": "S10E06",
@@ -6694,6 +9334,36 @@
       "title": "Pawns",
       "airdate": "2024-11-06",
       "airstamp": "2024-11-07T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E04",
+      "show": "FBI",
+      "code": "S07E04",
+      "title": "Doubted",
+      "airdate": "2024-11-12",
+      "airstamp": "2024-11-13T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E04",
+      "show": "International",
+      "code": "S04E04",
+      "title": "The Unwinnable War",
+      "airdate": "2024-11-12",
+      "airstamp": "2024-11-13T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E04",
+      "show": "Most Wanted",
+      "code": "S06E04",
+      "title": "Pig Butchering",
+      "airdate": "2024-11-12",
+      "airstamp": "2024-11-13T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6728,6 +9398,36 @@
       "note": ""
     },
     {
+      "id": "FBI S07E05",
+      "show": "FBI",
+      "code": "S07E05",
+      "title": "Pledges",
+      "airdate": "2024-11-19",
+      "airstamp": "2024-11-20T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E05",
+      "show": "International",
+      "code": "S04E05",
+      "title": "The Future's Looking Bright",
+      "airdate": "2024-11-19",
+      "airstamp": "2024-11-20T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E05",
+      "show": "Most Wanted",
+      "code": "S06E05",
+      "title": "Money Moves",
+      "airdate": "2024-11-19",
+      "airstamp": "2024-11-20T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E08",
       "show": "Med",
       "code": "S10E08",
@@ -6754,6 +9454,96 @@
       "title": "Penance",
       "airdate": "2024-11-20",
       "airstamp": "2024-11-21T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E06",
+      "show": "FBI",
+      "code": "S07E06",
+      "title": "Perfect",
+      "airdate": "2024-12-03",
+      "airstamp": "2024-12-04T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E06",
+      "show": "International",
+      "code": "S04E06",
+      "title": "They Paid More",
+      "airdate": "2024-12-03",
+      "airstamp": "2024-12-04T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E06",
+      "show": "Most Wanted",
+      "code": "S06E06",
+      "title": "Pageantry",
+      "airdate": "2024-12-03",
+      "airstamp": "2024-12-04T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E07",
+      "show": "FBI",
+      "code": "S07E07",
+      "title": "Monumental",
+      "airdate": "2024-12-10",
+      "airstamp": "2024-12-11T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E07",
+      "show": "International",
+      "code": "S04E07",
+      "title": "Keen as a Bean",
+      "airdate": "2024-12-10",
+      "airstamp": "2024-12-11T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E07",
+      "show": "Most Wanted",
+      "code": "S06E07",
+      "title": "Highway to Hell",
+      "airdate": "2024-12-10",
+      "airstamp": "2024-12-11T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E08",
+      "show": "FBI",
+      "code": "S07E08",
+      "title": "Riptide",
+      "airdate": "2024-12-17",
+      "airstamp": "2024-12-18T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E08",
+      "show": "International",
+      "code": "S04E08",
+      "title": "You'll Never See It Coming",
+      "airdate": "2024-12-17",
+      "airstamp": "2024-12-18T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E08",
+      "show": "Most Wanted",
+      "code": "S06E08",
+      "title": "The Electric Company",
+      "airdate": "2024-12-17",
+      "airstamp": "2024-12-18T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6818,6 +9608,36 @@
       "note": ""
     },
     {
+      "id": "FBI S07E09",
+      "show": "FBI",
+      "code": "S07E09",
+      "title": "Descent",
+      "airdate": "2025-01-28",
+      "airstamp": "2025-01-29T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E09",
+      "show": "International",
+      "code": "S04E09",
+      "title": "The Kill Floor",
+      "airdate": "2025-01-28",
+      "airstamp": "2025-01-29T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E09",
+      "show": "Most Wanted",
+      "code": "S06E09",
+      "title": "Moving On",
+      "airdate": "2025-01-28",
+      "airstamp": "2025-01-29T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Fire S13E11",
       "show": "Fire",
       "code": "S13E11",
@@ -6851,6 +9671,36 @@
       "crossoverGroup": "Fire S13E11"
     },
     {
+      "id": "FBI S07E10",
+      "show": "FBI",
+      "code": "S07E10",
+      "title": "Redoubt",
+      "airdate": "2025-02-04",
+      "airstamp": "2025-02-05T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E10",
+      "show": "International",
+      "code": "S04E10",
+      "title": "Keep Calm and Deliver The Biotoxin",
+      "airdate": "2025-02-04",
+      "airstamp": "2025-02-05T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E10",
+      "show": "Most Wanted",
+      "code": "S06E10",
+      "title": "Ars Moriendi",
+      "airdate": "2025-02-04",
+      "airstamp": "2025-02-05T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E12",
       "show": "Med",
       "code": "S10E12",
@@ -6881,6 +9731,66 @@
       "note": ""
     },
     {
+      "id": "FBI S07E11",
+      "show": "FBI",
+      "code": "S07E11",
+      "title": "Shelter",
+      "airdate": "2025-02-11",
+      "airstamp": "2025-02-12T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E11",
+      "show": "International",
+      "code": "S04E11",
+      "title": "Veritas Fidelis",
+      "airdate": "2025-02-11",
+      "airstamp": "2025-02-12T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E11",
+      "show": "Most Wanted",
+      "code": "S06E11",
+      "title": "Do You Realize??",
+      "airdate": "2025-02-11",
+      "airstamp": "2025-02-12T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E12",
+      "show": "FBI",
+      "code": "S07E12",
+      "title": "Manhunt",
+      "airdate": "2025-02-18",
+      "airstamp": "2025-02-19T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E12",
+      "show": "International",
+      "code": "S04E12",
+      "title": "Blood Doesn't Become Water",
+      "airdate": "2025-02-18",
+      "airstamp": "2025-02-19T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E12",
+      "show": "Most Wanted",
+      "code": "S06E12",
+      "title": "68 Seconds",
+      "airdate": "2025-02-18",
+      "airstamp": "2025-02-19T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E13",
       "show": "Med",
       "code": "S10E13",
@@ -6907,6 +9817,36 @@
       "title": "Street Jesus",
       "airdate": "2025-02-19",
       "airstamp": "2025-02-20T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E13",
+      "show": "FBI",
+      "code": "S07E13",
+      "title": "Unearth",
+      "airdate": "2025-02-25",
+      "airstamp": "2025-02-26T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E13",
+      "show": "International",
+      "code": "S04E13",
+      "title": "You've Been Greenlit",
+      "airdate": "2025-02-25",
+      "airstamp": "2025-02-26T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E13",
+      "show": "Most Wanted",
+      "code": "S06E13",
+      "title": "Greek Tragedy",
+      "airdate": "2025-02-25",
+      "airstamp": "2025-02-26T03:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -6971,6 +9911,66 @@
       "note": ""
     },
     {
+      "id": "FBI S07E14",
+      "show": "FBI",
+      "code": "S07E14",
+      "title": "Hitched",
+      "airdate": "2025-03-11",
+      "airstamp": "2025-03-12T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E14",
+      "show": "International",
+      "code": "S04E14",
+      "title": "A Winged Lion for Protection",
+      "airdate": "2025-03-11",
+      "airstamp": "2025-03-12T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E14",
+      "show": "Most Wanted",
+      "code": "S06E14",
+      "title": "100%",
+      "airdate": "2025-03-11",
+      "airstamp": "2025-03-12T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E15",
+      "show": "FBI",
+      "code": "S07E15",
+      "title": "Acolyte",
+      "airdate": "2025-03-18",
+      "airstamp": "2025-03-19T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E15",
+      "show": "International",
+      "code": "S04E15",
+      "title": "They May Get Their Wish",
+      "airdate": "2025-03-18",
+      "airstamp": "2025-03-19T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E15",
+      "show": "Most Wanted",
+      "code": "S06E15",
+      "title": "Four Bodies",
+      "airdate": "2025-03-18",
+      "airstamp": "2025-03-19T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E16",
       "show": "Med",
       "code": "S10E16",
@@ -6997,6 +9997,36 @@
       "title": "Seen and Unseen",
       "airdate": "2025-03-26",
       "airstamp": "2025-03-27T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E16",
+      "show": "FBI",
+      "code": "S07E16",
+      "title": "Covered",
+      "airdate": "2025-04-01",
+      "airstamp": "2025-04-02T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E16",
+      "show": "International",
+      "code": "S04E16",
+      "title": "Little Angel",
+      "airdate": "2025-04-01",
+      "airstamp": "2025-04-02T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E16",
+      "show": "Most Wanted",
+      "code": "S06E16",
+      "title": "Toxic Behavior",
+      "airdate": "2025-04-01",
+      "airstamp": "2025-04-02T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7031,6 +10061,66 @@
       "note": ""
     },
     {
+      "id": "FBI S07E17",
+      "show": "FBI",
+      "code": "S07E17",
+      "title": "Lineage",
+      "airdate": "2025-04-08",
+      "airstamp": "2025-04-09T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E17",
+      "show": "International",
+      "code": "S04E17",
+      "title": "Dead Dead",
+      "airdate": "2025-04-08",
+      "airstamp": "2025-04-09T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E17",
+      "show": "Most Wanted",
+      "code": "S06E17",
+      "title": "Gut Job",
+      "airdate": "2025-04-08",
+      "airstamp": "2025-04-09T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E18",
+      "show": "FBI",
+      "code": "S07E18",
+      "title": "Blkpill",
+      "airdate": "2025-04-15",
+      "airstamp": "2025-04-16T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E18",
+      "show": "International",
+      "code": "S04E18",
+      "title": "Lone Wolf",
+      "airdate": "2025-04-15",
+      "airstamp": "2025-04-16T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E18",
+      "show": "Most Wanted",
+      "code": "S06E18",
+      "title": "Trust",
+      "airdate": "2025-04-15",
+      "airstamp": "2025-04-16T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E18",
       "show": "Med",
       "code": "S10E18",
@@ -7057,6 +10147,36 @@
       "title": "Demons",
       "airdate": "2025-04-16",
       "airstamp": "2025-04-17T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E19",
+      "show": "FBI",
+      "code": "S07E19",
+      "title": "Partner",
+      "airdate": "2025-04-22",
+      "airstamp": "2025-04-23T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E19",
+      "show": "International",
+      "code": "S04E19",
+      "title": "Flinch Now and It's Over",
+      "airdate": "2025-04-22",
+      "airstamp": "2025-04-23T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E19",
+      "show": "Most Wanted",
+      "code": "S06E19",
+      "title": "Starman",
+      "airdate": "2025-04-22",
+      "airstamp": "2025-04-23T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7091,6 +10211,36 @@
       "note": ""
     },
     {
+      "id": "FBI S07E20",
+      "show": "FBI",
+      "code": "S07E20",
+      "title": "Startup",
+      "airdate": "2025-05-06",
+      "airstamp": "2025-05-07T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E20",
+      "show": "International",
+      "code": "S04E20",
+      "title": "We're Out of Here",
+      "airdate": "2025-05-06",
+      "airstamp": "2025-05-07T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E20",
+      "show": "Most Wanted",
+      "code": "S06E20",
+      "title": "Trash Day",
+      "airdate": "2025-05-06",
+      "airstamp": "2025-05-07T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E20",
       "show": "Med",
       "code": "S10E20",
@@ -7121,6 +10271,36 @@
       "note": ""
     },
     {
+      "id": "FBI S07E21",
+      "show": "FBI",
+      "code": "S07E21",
+      "title": "Devoted",
+      "airdate": "2025-05-13",
+      "airstamp": "2025-05-14T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E21",
+      "show": "International",
+      "code": "S04E21",
+      "title": "Herbivore Man",
+      "airdate": "2025-05-13",
+      "airstamp": "2025-05-14T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E21",
+      "show": "Most Wanted",
+      "code": "S06E21",
+      "title": "Souls on ICE",
+      "airdate": "2025-05-13",
+      "airstamp": "2025-05-14T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S10E21",
       "show": "Med",
       "code": "S10E21",
@@ -7147,6 +10327,36 @@
       "title": "Open Casket",
       "airdate": "2025-05-14",
       "airstamp": "2025-05-15T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S07E22",
+      "show": "FBI",
+      "code": "S07E22",
+      "title": "A New Day",
+      "airdate": "2025-05-20",
+      "airstamp": "2025-05-21T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "International S04E22",
+      "show": "International",
+      "code": "S04E22",
+      "title": "Gaijin",
+      "airdate": "2025-05-20",
+      "airstamp": "2025-05-21T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Most Wanted S06E22",
+      "show": "Most Wanted",
+      "code": "S06E22",
+      "title": "The Circle Game",
+      "airdate": "2025-05-20",
+      "airstamp": "2025-05-21T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7241,6 +10451,16 @@
       "note": ""
     },
     {
+      "id": "FBI S08E01",
+      "show": "FBI",
+      "code": "S08E01",
+      "title": "Takeover",
+      "airdate": "2025-10-13",
+      "airstamp": "2025-10-14T01:01:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S11E03",
       "show": "Med",
       "code": "S11E03",
@@ -7267,6 +10487,16 @@
       "title": "Canaryville",
       "airdate": "2025-10-15",
       "airstamp": "2025-10-16T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E02",
+      "show": "FBI",
+      "code": "S08E02",
+      "title": "Captured",
+      "airdate": "2025-10-20",
+      "airstamp": "2025-10-21T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7301,6 +10531,16 @@
       "note": ""
     },
     {
+      "id": "FBI S08E03",
+      "show": "FBI",
+      "code": "S08E03",
+      "title": "Boy Scout",
+      "airdate": "2025-10-27",
+      "airstamp": "2025-10-28T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S11E05",
       "show": "Med",
       "code": "S11E05",
@@ -7327,6 +10567,16 @@
       "title": "Miami",
       "airdate": "2025-10-29",
       "airstamp": "2025-10-30T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E04",
+      "show": "FBI",
+      "code": "S08E04",
+      "title": "Manifest",
+      "airdate": "2025-11-03",
+      "airstamp": "2025-11-04T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7361,6 +10611,16 @@
       "note": ""
     },
     {
+      "id": "FBI S08E05",
+      "show": "FBI",
+      "code": "S08E05",
+      "title": "Falsetto",
+      "airdate": "2025-11-10",
+      "airstamp": "2025-11-11T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S11E07",
       "show": "Med",
       "code": "S11E07",
@@ -7387,6 +10647,56 @@
       "title": "Impulse Control",
       "airdate": "2025-11-12",
       "airstamp": "2025-11-13T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E06",
+      "show": "FBI",
+      "code": "S08E06",
+      "title": "Parental",
+      "airdate": "2025-11-17",
+      "airstamp": "2025-11-18T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E07",
+      "show": "FBI",
+      "code": "S08E07",
+      "title": "Fadeaway",
+      "airdate": "2025-12-01",
+      "airstamp": "2025-12-02T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E08",
+      "show": "FBI",
+      "code": "S08E08",
+      "title": "Ratlined",
+      "airdate": "2025-12-08",
+      "airstamp": "2025-12-09T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E09",
+      "show": "FBI",
+      "code": "S08E09",
+      "title": "Lone Wolf",
+      "airdate": "2025-12-15",
+      "airstamp": "2025-12-16T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E10",
+      "show": "FBI",
+      "code": "S08E10",
+      "title": "Wolf Pack",
+      "airdate": "2025-12-15",
+      "airstamp": "2025-12-16T02:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7541,6 +10851,26 @@
       "note": ""
     },
     {
+      "id": "FBI S08E11",
+      "show": "FBI",
+      "code": "S08E11",
+      "title": "Confetti",
+      "airdate": "2026-02-23",
+      "airstamp": "2026-02-24T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E12",
+      "show": "FBI",
+      "code": "S08E12",
+      "title": "Daybreak",
+      "airdate": "2026-03-02",
+      "airstamp": "2026-03-03T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Fire S14E13",
       "show": "Fire",
       "code": "S14E13",
@@ -7574,6 +10904,16 @@
       "crossoverGroup": "Fire S14E13"
     },
     {
+      "id": "FBI S08E13",
+      "show": "FBI",
+      "code": "S08E13",
+      "title": "Fanatics",
+      "airdate": "2026-03-09",
+      "airstamp": "2026-03-10T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S11E14",
       "show": "Med",
       "code": "S11E14",
@@ -7604,6 +10944,16 @@
       "note": ""
     },
     {
+      "id": "FBI S08E14",
+      "show": "FBI",
+      "code": "S08E14",
+      "title": "Forgiven",
+      "airdate": "2026-03-16",
+      "airstamp": "2026-03-17T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S11E15",
       "show": "Med",
       "code": "S11E15",
@@ -7630,6 +10980,26 @@
       "title": "Live or Die by Your CI",
       "airdate": "2026-03-18",
       "airstamp": "2026-03-19T02:20:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E15",
+      "show": "FBI",
+      "code": "S08E15",
+      "title": "Crusader",
+      "airdate": "2026-03-23",
+      "airstamp": "2026-03-24T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E16",
+      "show": "FBI",
+      "code": "S08E16",
+      "title": "3 Up, 3 Down",
+      "airdate": "2026-03-30",
+      "airstamp": "2026-03-31T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7694,6 +11064,26 @@
       "note": ""
     },
     {
+      "id": "FBI S08E17",
+      "show": "FBI",
+      "code": "S08E17",
+      "title": "Shahadah",
+      "airdate": "2026-04-13",
+      "airstamp": "2026-04-14T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E18",
+      "show": "FBI",
+      "code": "S08E18",
+      "title": "Behavior",
+      "airdate": "2026-04-20",
+      "airstamp": "2026-04-21T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S11E18",
       "show": "Med",
       "code": "S11E18",
@@ -7720,6 +11110,16 @@
       "title": "The Wicked River",
       "airdate": "2026-04-22",
       "airstamp": "2026-04-23T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E19",
+      "show": "FBI",
+      "code": "S08E19",
+      "title": "Fidelity",
+      "airdate": "2026-04-27",
+      "airstamp": "2026-04-28T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7754,6 +11154,16 @@
       "note": ""
     },
     {
+      "id": "FBI S08E20",
+      "show": "FBI",
+      "code": "S08E20",
+      "title": "Roleplay",
+      "airdate": "2026-05-04",
+      "airstamp": "2026-05-05T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S11E20",
       "show": "Med",
       "code": "S11E20",
@@ -7780,6 +11190,16 @@
       "title": "The Lost Years",
       "airdate": "2026-05-06",
       "airstamp": "2026-05-07T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S08E21",
+      "show": "FBI",
+      "code": "S08E21",
+      "title": "Long Shot",
+      "airdate": "2026-05-11",
+      "airstamp": "2026-05-12T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7814,6 +11234,26 @@
       "note": ""
     },
     {
+      "id": "FBI S08E22",
+      "show": "FBI",
+      "code": "S08E22",
+      "title": "Defector",
+      "airdate": "2026-05-18",
+      "airstamp": "2026-05-19T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S09E01",
+      "show": "FBI",
+      "code": "S09E01",
+      "title": "Rendition",
+      "airdate": "2026-10-05",
+      "airstamp": "2026-10-06T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S12E01",
       "show": "Med",
       "code": "S12E01",
@@ -7840,6 +11280,16 @@
       "title": "Demolition",
       "airdate": "2026-10-07",
       "airstamp": "2026-10-08T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S09E02",
+      "show": "FBI",
+      "code": "S09E02",
+      "title": "Omissions",
+      "airdate": "2026-10-12",
+      "airstamp": "2026-10-13T00:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7874,6 +11324,16 @@
       "note": ""
     },
     {
+      "id": "FBI S09E03",
+      "show": "FBI",
+      "code": "S09E03",
+      "title": "White Rock",
+      "airdate": "2026-10-19",
+      "airstamp": "2026-10-20T00:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S12E03",
       "show": "Med",
       "code": "S12E03",
@@ -7900,6 +11360,16 @@
       "title": "Under the Surface",
       "airdate": "2026-10-21",
       "airstamp": "2026-10-22T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S09E04",
+      "show": "FBI",
+      "code": "S09E04",
+      "title": "Reticence",
+      "airdate": "2026-10-26",
+      "airstamp": "2026-10-27T00:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7934,6 +11404,16 @@
       "note": ""
     },
     {
+      "id": "FBI S09E05",
+      "show": "FBI",
+      "code": "S09E05",
+      "title": "Atonement",
+      "airdate": "2026-11-02",
+      "airstamp": "2026-11-03T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S12E05",
       "show": "Med",
       "code": "S12E05",
@@ -7960,6 +11440,16 @@
       "title": "Dark Imaginings",
       "airdate": "2026-11-04",
       "airstamp": "2026-11-05T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S09E06",
+      "show": "FBI",
+      "code": "S09E06",
+      "title": "Ultimatum",
+      "airdate": "2026-11-09",
+      "airstamp": "2026-11-10T01:00:00+00:00",
       "crossover": false,
       "note": ""
     },
@@ -7994,6 +11484,16 @@
       "note": ""
     },
     {
+      "id": "FBI S09E07",
+      "show": "FBI",
+      "code": "S09E07",
+      "title": "Posterity",
+      "airdate": "2026-11-16",
+      "airstamp": "2026-11-17T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
       "id": "Med S12E07",
       "show": "Med",
       "code": "S12E07",
@@ -8020,6 +11520,16 @@
       "title": "Persons Yet Unknown",
       "airdate": "2026-11-18",
       "airstamp": "2026-11-19T03:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "FBI S09E08",
+      "show": "FBI",
+      "code": "S09E08",
+      "title": "22 Minutes",
+      "airdate": "2026-11-30",
+      "airstamp": "2026-12-01T01:00:00+00:00",
       "crossover": false,
       "note": ""
     }
