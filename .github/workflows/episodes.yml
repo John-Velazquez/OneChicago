@@ -1,5 +1,9 @@
 name: Update One Chicago episodes
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sync.py'
   schedule:
     - cron: '20 11 * * *'
   workflow_dispatch:
