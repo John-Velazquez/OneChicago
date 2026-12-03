@@ -4,7 +4,7 @@ import json, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-SHOWS={"Fire":"Chicago Fire","Med":"Chicago Med","P.D.":"Chicago P.D.","FBI":"FBI","Most Wanted":"FBI: Most Wanted","International":"FBI: International"}
+SHOWS={"Fire":"Chicago Fire","Med":"Chicago Med","P.D.":"Chicago P.D.","Most Wanted":"FBI: Most Wanted","International":"FBI: International"}
 OUT=Path(__file__).resolve().parents[1]/"data"
 OUT.mkdir(exist_ok=True)
 now=datetime.now(timezone.utc)
