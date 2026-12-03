@@ -4,7 +4,7 @@ import json, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-SHOWS={"Fire":"Chicago Fire","Med":"Chicago Med","P.D.":"Chicago P.D."}
+SHOWS={"Fire":"Chicago Fire","Med":"Chicago Med","P.D.":"Chicago P.D.","FBI":"FBI","Most Wanted":"FBI: Most Wanted","International":"FBI: International"}
 OUT=Path(__file__).resolve().parents[1]/"data"
 OUT.mkdir(exist_ok=True)
 now=datetime.now(timezone.utc)
@@ -17,6 +17,11 @@ rows=[]
 for key,name in SHOWS.items():
     url="https://api.tvmaze.com/singlesearch/shows?q="+urllib.parse.quote(name)
     show=get(url)
+    # Resolve exact show titles rather than relying solely on fuzzy search results.
+    if show.get("name","").casefold()!=name.casefold():
+        candidates=get("https://api.tvmaze.com/search/shows?q="+urllib.parse.quote(name))
+        exact=next((item["show"] for item in candidates if item["show"].get("name","").casefold()==name.casefold()),None)
+        if exact: show=exact
     for ep in get(f"https://api.tvmaze.com/shows/{show['id']}/episodes"):
         if ep.get("number") is None or ep.get("season") is None: continue
         aired=(ep.get("airstamp") or "")
