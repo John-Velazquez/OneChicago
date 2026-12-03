@@ -180,7 +180,7 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
   <span class="chip cross">FBI: Most Wanted · FBI: International (all episodes)</span>
   <span class="chip cross">Highlighted crossover episode</span>
 </section>
-<div class="bar"><span id="progress">0 watched</span><input type="search" id="search" placeholder="Find season / episode / crossover"><select id="series"><option value="">All shows</option><option>Fire</option><option>P.D.</option><option>Med</option><option>SVU</option><option>Justice</option><option value="Most Wanted">FBI: Most Wanted</option><option value="International">FBI: International</option></select><label><input id="onlyCross" type="checkbox"> Crossovers only</label><button id="clear">Clear watched</button><button onclick="window.print()">Print</button></div><ul class="listing" id="episodes">
+<div class="bar"><span id="progress">0 watched</span><input type="search" id="search" placeholder="Find season / episode / crossover"><select id="series"><option value="">All shows</option><option>Fire</option><option>P.D.</option><option>Med</option><option>SVU</option><option>Justice</option><option value="Most Wanted">FBI: Most Wanted</option><option value="International">FBI: International</option></select><label><input id="onlyCross" type="checkbox"> Crossovers only</label><button id="hideWatched" type="button" aria-pressed="false">Hide watched</button><button id="clear">Clear watched</button><button onclick="window.print()">Print</button></div><ul class="listing" id="episodes">
 <li class="ep " data-series="Fire" data-search="fire s01e01 "><span class="ord">001</span><input aria-label="Watched Fire S01E01" type="checkbox" data-id="Fire S01E01"><span class="series cf">CF</span><span class="code">S01E01</span><span></span></li>
 <li class="ep " data-series="Fire" data-search="fire s01e02 "><span class="ord">002</span><input aria-label="Watched Fire S01E02" type="checkbox" data-id="Fire S01E02"><span class="series cf">CF</span><span class="code">S01E02</span><span></span></li>
 <li class="ep " data-series="Fire" data-search="fire s01e03 "><span class="ord">003</span><input aria-label="Watched Fire S01E03" type="checkbox" data-id="Fire S01E03"><span class="series cf">CF</span><span class="code">S01E03</span><span></span></li>
@@ -974,6 +974,8 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
 <li class="ep " data-series="P.D." data-search="p.d. s14e01 "><span class="ord">791</span><input aria-label="Watched P.D. S14E01" type="checkbox" data-id="P.D. S14E01"><span class="series pd">PD</span><span class="code">S14E01</span><span></span></li>
 </ul><script>
 const key='chicagoWatchOrder2026';
+const hideWatchedKey='chicagoHideWatched2026';
+let hideWatched=localStorage.getItem(hideWatchedKey)==='true';
 // Filter visibility patch: 2026-12-02.
 let done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
 let items=[...document.querySelectorAll('.ep')];
@@ -986,11 +988,12 @@ for(const row of items){const cell=document.createElement('span');cell.className
 const escapeHTML=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function render(){
  const q=document.getElementById('search').value.trim().toLowerCase(),series=document.getElementById('series').value,cross=document.getElementById('onlyCross').checked;
+ const toggle=document.getElementById('hideWatched');toggle.textContent=hideWatched?'Show watched':'Hide watched';toggle.setAttribute('aria-pressed',String(hideWatched));
  let checked=0;
  for(const row of items){
   const box=row.querySelector('input[data-id]');if(!box)continue;
   box.checked=!!done[box.dataset.id];row.classList.toggle('done',box.checked);if(box.checked)checked++;
-  const exclude=!!((series&&row.dataset.series!==series)||(cross&&!row.classList.contains('crossover'))||(q&&!(row.dataset.search||'').includes(q)));
+  const exclude=!!((series&&row.dataset.series!==series)||(cross&&!row.classList.contains('crossover'))||(q&&!(row.dataset.search||'').includes(q))||(hideWatched&&box.checked));
   row.hidden=exclude;
   row.style.setProperty('display',exclude?'none':'grid','important');
  }
@@ -1000,6 +1003,7 @@ list.addEventListener('change',e=>{
  if(e.target.matches('input[data-id]')){done[e.target.dataset.id]=e.target.checked;localStorage.setItem(key,JSON.stringify(done));render();}
 });
 ['search','series','onlyCross'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+document.getElementById('hideWatched').addEventListener('click',()=>{hideWatched=!hideWatched;localStorage.setItem(hideWatchedKey,String(hideWatched));render();});
 document.getElementById('clear').addEventListener('click',()=>{if(confirm('Reset all watched checkmarks?')){done={};localStorage.removeItem(key);render();}});
 render();
 // Watch order follows original broadcast air dates, including crossover chapters.
