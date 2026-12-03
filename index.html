@@ -162,7 +162,7 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
 </header>
 <section class="intro">
 <h2>Full episode-by-episode watch checklist</h2>
-<p class="muted">Chicago Fire, Chicago P.D., Chicago Med — through October 11, 2026. All aired episodes from Chicago Fire, Chicago P.D., Chicago Med, FBI: Most Wanted and FBI: International are included; SVU and Chicago Justice appear only for their connected crossover chapters. Crossovers are explicitly grouped in story sequence. Between those events, episodes are placed in air-date order. Crossover chapters are kept together in story order when their actual air dates differ. For the finer fan-curated story timeline, consult <a href="https://onechicago.vercel.app/">One Chicago Roster</a>.</p>
+<p class="muted">Chicago Fire, Chicago P.D., Chicago Med — through October 11, 2026. All aired episodes from Chicago Fire, Chicago P.D., Chicago Med, FBI: Most Wanted and FBI: International are included; SVU and Chicago Justice appear only for their connected crossover chapters. Crossovers are highlighted but follow the original broadcast dates. Between those events, episodes are placed in air-date order. Crossover chapters are kept together in story order when their actual air dates differ. For the finer fan-curated story timeline, consult <a href="https://onechicago.vercel.app/">One Chicago Roster</a>.</p>
 </section>
 <section class="stats" aria-label="Watch order stats">
   <div class="stat"><span class="label">Episodes</span><span class="value">791</span><small>All watch-order entries in this checklist</small></div>
@@ -180,7 +180,8 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
   <span class="chip cross">FBI: Most Wanted · FBI: International (all episodes)</span>
   <span class="chip cross">Highlighted crossover episode</span>
 </section>
-<div class="bar"><span id="progress">0 watched</span><input type="search" id="search" placeholder="Find season / episode / crossover"><select id="series"><option value="">All shows</option><option>Fire</option><option>P.D.</option><option>Med</option><option>SVU</option><option>Justice</option><option value="Most Wanted">FBI: Most Wanted</option><option value="International">FBI: International</option></select><label><input id="onlyCross" type="checkbox"> Crossovers only</label><button id="clear">Clear watched</button><button onclick="window.print()">Print</button></div><ul class="listing" id="episodes"><li class="ep " data-series="Fire" data-search="fire s01e01 "><span class="ord">001</span><input aria-label="Watched Fire S01E01" type="checkbox" data-id="Fire S01E01"><span class="series cf">CF</span><span class="code">S01E01</span><span></span></li>
+<div class="bar"><span id="progress">0 watched</span><input type="search" id="search" placeholder="Find season / episode / crossover"><select id="series"><option value="">All shows</option><option>Fire</option><option>P.D.</option><option>Med</option><option>SVU</option><option>Justice</option><option value="Most Wanted">FBI: Most Wanted</option><option value="International">FBI: International</option></select><label><input id="onlyCross" type="checkbox"> Crossovers only</label><button id="clear">Clear watched</button><button onclick="window.print()">Print</button></div><ul class="listing" id="episodes">
+<li class="ep " data-series="Fire" data-search="fire s01e01 "><span class="ord">001</span><input aria-label="Watched Fire S01E01" type="checkbox" data-id="Fire S01E01"><span class="series cf">CF</span><span class="code">S01E01</span><span></span></li>
 <li class="ep " data-series="Fire" data-search="fire s01e02 "><span class="ord">002</span><input aria-label="Watched Fire S01E02" type="checkbox" data-id="Fire S01E02"><span class="series cf">CF</span><span class="code">S01E02</span><span></span></li>
 <li class="ep " data-series="Fire" data-search="fire s01e03 "><span class="ord">003</span><input aria-label="Watched Fire S01E03" type="checkbox" data-id="Fire S01E03"><span class="series cf">CF</span><span class="code">S01E03</span><span></span></li>
 <li class="ep " data-series="Fire" data-search="fire s01e04 "><span class="ord">004</span><input aria-label="Watched Fire S01E04" type="checkbox" data-id="Fire S01E04"><span class="series cf">CF</span><span class="code">S01E04</span><span></span></li>
@@ -970,7 +971,8 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
 <li class="ep " data-series="P.D." data-search="p.d. s13e21 "><span class="ord">788</span><input aria-label="Watched P.D. S13E21" type="checkbox" data-id="P.D. S13E21"><span class="series pd">PD</span><span class="code">S13E21</span><span></span></li>
 <li class="ep " data-series="Med" data-search="med s12e01 "><span class="ord">789</span><input aria-label="Watched Med S12E01" type="checkbox" data-id="Med S12E01"><span class="series cm">CM</span><span class="code">S12E01</span><span></span></li>
 <li class="ep " data-series="Fire" data-search="fire s15e01 "><span class="ord">790</span><input aria-label="Watched Fire S15E01" type="checkbox" data-id="Fire S15E01"><span class="series cf">CF</span><span class="code">S15E01</span><span></span></li>
-<li class="ep " data-series="P.D." data-search="p.d. s14e01 "><span class="ord">791</span><input aria-label="Watched P.D. S14E01" type="checkbox" data-id="P.D. S14E01"><span class="series pd">PD</span><span class="code">S14E01</span><span></span></li></ul><script>
+<li class="ep " data-series="P.D." data-search="p.d. s14e01 "><span class="ord">791</span><input aria-label="Watched P.D. S14E01" type="checkbox" data-id="P.D. S14E01"><span class="series pd">PD</span><span class="code">S14E01</span><span></span></li>
+</ul><script>
 const key='chicagoWatchOrder2026';
 // Filter visibility patch: 2026-12-02.
 let done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
@@ -1000,7 +1002,7 @@ list.addEventListener('change',e=>{
 ['search','series','onlyCross'].forEach(id=>document.getElementById(id).addEventListener('input',render));
 document.getElementById('clear').addEventListener('click',()=>{if(confirm('Reset all watched checkmarks?')){done={};localStorage.removeItem(key);render();}});
 render();
-// All aired episodes follow verified broadcast dates; connected crossover chapters stay together in story order.
+// Watch order follows original broadcast air dates, including crossover chapters.
 fetch('./data/episodes.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Episode feed unavailable');return r.json();}).then(data=>{
  const episodes=Array.isArray(data)?data:(data.episodes||[]);
  const seen=new Set(items.map(row=>row.querySelector('input[data-id]')?.dataset.id));
@@ -1011,8 +1013,8 @@ fetch('./data/episodes.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if
   if(title&&!title.textContent.trim()&&e.title)title.textContent=e.title;
   row.dataset.search=(row.dataset.search+' '+(e.title||'')+' '+(e.airdate||'')).toLowerCase();
  }
- // Preserve the 796 curated chapters, then insert every aired episode from the
- // connected series into its chronological slot without losing existing watch progress.
+ // Preserve all historical chapters, then insert every aired episode from the
+ // connected series into chronological order without losing existing watch progress.
  const showMeta={
    Fire:['CF','cf'],Med:['CM','cm'],'P.D.':['PD','pd'],
    'Most Wanted':['MW','mw'],International:['INT','intl']
@@ -1024,19 +1026,14 @@ fetch('./data/episodes.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if
   const code=e.code||('S'+String(e.season||0).padStart(2,'0')+'E'+String(e.number||0).padStart(2,'0'));
   return {show,code,id:show+' '+code,raw:e};
  };
- // Existing crossover rows are curated: never duplicate or reorder them.
+ // Existing crossover rows are retained without duplicates.
  const additions=episodes.map(normalize).filter(e=>showMeta[e.show]&&!seen.has(e.id)&&!seen.has(e.raw.id)&&!e.raw.review_required&&!e.raw.needs_review);
  additions.sort((a,b)=>(a.raw.airdate||'').localeCompare(b.raw.airdate||'')||a.show.localeCompare(b.show)||a.code.localeCompare(b.code));
  for(const row of items){
   const id=row.querySelector('input[data-id]')?.dataset.id;
   row.dataset.airdate=byId.get(id)?.airdate||((crossoverDates[id]||'').replace(/^(\d{2})\/(\d{2})\/(\d{4})$/,'$3-$1-$2'))||'';
  }
- // Preserve intentionally contiguous crossover chapters as indivisible story blocks.
- const blocks=[];
- items.forEach((row,i)=>{
-  if(row.classList.contains('crossover')&&i>0&&items[i-1].classList.contains('crossover')) blocks[blocks.length-1].push(row);
-  else blocks.push([row]);
- });
+ // Every episode is ordered by original broadcast air date (no story-order exceptions).
  for(const e of additions){
   const el=document.createElement('li');el.className='ep';
   el.dataset.series=e.show;el.dataset.airdate=e.raw.airdate||'';
@@ -1044,14 +1041,12 @@ fetch('./data/episodes.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if
   if(e.raw.crossover)el.classList.add('crossover');
   const [abbr,kind]=showMeta[e.show];
   el.innerHTML='<span class="ord"></span><input type="checkbox" data-id="'+escapeHTML(e.id)+'" aria-label="Watched '+escapeHTML(e.id)+'"><span class="series '+kind+'">'+abbr+'</span><span class="code">'+escapeHTML(e.code)+'</span><span>'+escapeHTML(e.raw.title||'')+'</span><span class="air-date">'+escapeHTML(displayAirDate(e.raw.airdate))+'</span>';
-  // New standalone episodes enter the same dated timeline as curated story blocks.
-  list.appendChild(el);items.push(el);blocks.push([el]);seen.add(e.id);
+  list.appendChild(el);items.push(el);seen.add(e.id);
  }
- blocks.sort((a,b)=>{
-  const date=rows=>rows.map(row=>row.dataset.airdate).filter(Boolean).sort()[0]||'9999-12-31';
-  return date(a).localeCompare(date(b));
- });
- items=blocks.flat();
+ // Stable ordering keeps same-day episodes in existing order.
+ items=items.map((row,index)=>({row,index})).sort((a,b)=>
+  (a.row.dataset.airdate||'9999-12-31').localeCompare(b.row.dataset.airdate||'9999-12-31')||a.index-b.index
+ ).map(entry=>entry.row);
  for(const row of items)list.appendChild(row);
  items.forEach((row,index)=>{row.querySelector('.ord').textContent=String(index+1).padStart(3,'0')});
  const totalStat=document.querySelector('.stats .stat .value');
