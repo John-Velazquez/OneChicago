@@ -161,13 +161,13 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
 </header>
 <section class="intro">
 <h2>Full episode-by-episode watch checklist</h2>
-<p class="muted">Chicago Fire, Chicago P.D., Chicago Med — through October 11, 2026. All aired Chicago Fire, Chicago P.D., and Chicago Med episodes are included, plus selected crossover chapters from Law &amp; Order: SVU, Chicago Justice, FBI, FBI: Most Wanted, and FBI: International. Crossovers are explicitly grouped in story sequence. Between those events, a practical alternating-season viewing order is used; that order is <b>not a fully verified in-universe chronology</b> for every standalone episode, especially during 2014–2018. For the finer fan-curated story timeline, consult <a href="https://onechicago.vercel.app/">One Chicago Roster</a>.</p>
+<p class="muted">Chicago Fire, Chicago P.D., Chicago Med — through October 11, 2026. All aired episodes from Chicago Fire, Chicago P.D., Chicago Med, Law &amp; Order: SVU, FBI, FBI: Most Wanted and FBI: International are included; Chicago Justice appears only for the three-part crossover. Crossovers are explicitly grouped in story sequence. Between those events, a practical alternating-season viewing order is used; that order is <b>not a fully verified in-universe chronology</b> for every standalone episode, especially during 2014–2018. For the finer fan-curated story timeline, consult <a href="https://onechicago.vercel.app/">One Chicago Roster</a>.</p>
 </section>
 <section class="stats" aria-label="Watch order stats">
   <div class="stat"><span class="label">Episodes</span><span class="value">796</span><small>All watch-order entries in this checklist</small></div>
   <div class="stat"><span class="label">Crossovers</span><span class="value">15</span><small>Major crossover events aligned in story sequence</small></div>
   <div class="stat"><span class="label">Timeline</span><span class="value">2012–2026</span><small>Through the October 11, 2026 current-season point</small></div>
-  <div class="stat"><span class="label">Includes</span><span class="value">6 shows + 2 FBI spinoffs</span><small>Chicago Justice, SVU, FBI, Most Wanted and International crossover chapters</small></div>
+  <div class="stat"><span class="label">Includes</span><span class="value">6 shows + 2 FBI spinoffs</span><small>Full SVU and FBI-family episode lists; Chicago Justice crossover only</small></div>
 </section>
 <section class="legend" aria-label="Legend">
   <span class="legend-title">Legend</span>
@@ -175,7 +175,8 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
   <span class="chip med">Chicago Med</span>
   <span class="chip pd">Chicago P.D.</span>
   <span class="chip svu">Law &amp; Order: SVU</span>
-  <span class="chip cross">Chicago Justice · FBI · Most Wanted · International crossovers</span>
+  <span class="chip cross">Chicago Justice (crossover only)</span>
+  <span class="chip cross">FBI · Most Wanted · International (all episodes)</span>
   <span class="chip cross">Highlighted crossover episode</span>
 </section>
 <div class="bar"><span id="progress">0 watched</span><input type="search" id="search" placeholder="Find season / episode / crossover"><select id="series"><option value="">All shows</option><option>Fire</option><option>P.D.</option><option>Med</option><option>SVU</option><option>Justice</option><option>FBI</option><option>Most Wanted</option><option>International</option></select><label><input id="onlyCross" type="checkbox"> Crossovers only</label><button id="clear">Clear watched</button><button onclick="window.print()">Print</button></div><ul class="listing" id="episodes"><li class="ep " data-series="Fire" data-search="fire s01e01 "><span class="ord">001</span><input aria-label="Watched Fire S01E01" type="checkbox" data-id="Fire S01E01"><span class="series cf">CF</span><span class="code">S01E01</span><span></span></li>
@@ -1012,15 +1013,45 @@ fetch('./data/episodes.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if
   if(title&&!title.textContent.trim()&&e.title)title.textContent=e.title;
   row.dataset.search=(row.dataset.search+' '+(e.title||'')+' '+(e.airdate||'')).toLowerCase();
  }
- const normalize=e=>{const show=({'Chicago Fire':'Fire','Chicago Med':'Med','Chicago P.D.':'P.D.','PD':'P.D.'})[e.show]||e.show;
- const code=e.code||('S'+String(e.season||0).padStart(2,'0')+'E'+String(e.number||0).padStart(2,'0'));
- return {show,code,id:show+' '+code,raw:e};};
- const additions=episodes.map(normalize).filter(e=>['Fire','Med','P.D.'].includes(e.show)&&!seen.has(e.id)&&!seen.has(e.raw.id)&&!e.raw.crossover&&!e.raw.review_required&&!e.raw.needs_review);
- additions.sort((a,b)=>(a.raw.airdate||'').localeCompare(b.raw.airdate||'')||a.show.localeCompare(b.show));
- for(const e of additions){const el=document.createElement('li');el.className='ep';el.dataset.series=e.show;el.dataset.search=(e.show+' '+e.code+' '+(e.raw.title||'')).toLowerCase();
- const abbr=e.show==='Fire'?'CF':e.show==='Med'?'CM':'PD',kind=e.show==='Fire'?'cf':e.show==='Med'?'cm':'pd';
- el.innerHTML='<span class="ord">'+String(items.length+1).padStart(3,'0')+'</span><input type="checkbox" data-id="'+escapeHTML(e.id)+'" aria-label="Watched '+escapeHTML(e.id)+'"><span class="series '+kind+'">'+abbr+'</span><span class="code">'+escapeHTML(e.code)+'</span><span>'+escapeHTML(e.raw.title||'')+'</span><span class="air-date">'+escapeHTML(displayAirDate(e.raw.airdate))+'</span>';
- list.appendChild(el);items.push(el);seen.add(e.id);}
+ // Preserve the 796 curated chapters, then insert every aired episode from the
+ // connected series into its chronological slot without losing existing watch progress.
+ const showMeta={
+   Fire:['CF','cf'],Med:['CM','cm'],'P.D.':['PD','pd'],SVU:['SVU','svu'],
+   FBI:['FBI','fbi'],'Most Wanted':['MW','mw'],International:['INT','intl']
+ };
+ const normalize=e=>{
+  const show=({'Chicago Fire':'Fire','Chicago Med':'Med','Chicago P.D.':'P.D.',
+   'Law & Order: Special Victims Unit':'SVU','FBI: Most Wanted':'Most Wanted',
+   'FBI: International':'International',PD:'P.D.'})[e.show]||e.show;
+  const code=e.code||('S'+String(e.season||0).padStart(2,'0')+'E'+String(e.number||0).padStart(2,'0'));
+  return {show,code,id:show+' '+code,raw:e};
+ };
+ // Existing crossover rows are curated: never duplicate or reorder them.
+ const additions=episodes.map(normalize).filter(e=>showMeta[e.show]&&!seen.has(e.id)&&!seen.has(e.raw.id)&&!e.raw.review_required&&!e.raw.needs_review);
+ additions.sort((a,b)=>(a.raw.airdate||'').localeCompare(b.raw.airdate||'')||a.show.localeCompare(b.show)||a.code.localeCompare(b.code));
+ for(const row of items){
+  const id=row.querySelector('input[data-id]')?.dataset.id;
+  row.dataset.airdate=byId.get(id)?.airdate||((crossoverDates[id]||'').split('/').reverse().join('-'))||'';
+ }
+ for(const e of additions){
+  const el=document.createElement('li');el.className='ep';
+  el.dataset.series=e.show;el.dataset.airdate=e.raw.airdate||'';
+  el.dataset.search=(e.show+' '+e.code+' '+(e.raw.title||'')+' '+(e.raw.airdate||'')).toLowerCase();
+  if(e.raw.crossover)el.classList.add('crossover');
+  const [abbr,kind]=showMeta[e.show];
+  el.innerHTML='<span class="ord"></span><input type="checkbox" data-id="'+escapeHTML(e.id)+'" aria-label="Watched '+escapeHTML(e.id)+'"><span class="series '+kind+'">'+abbr+'</span><span class="code">'+escapeHTML(e.code)+'</span><span>'+escapeHTML(e.raw.title||'')+'</span><span class="air-date">'+escapeHTML(displayAirDate(e.raw.airdate))+'</span>';
+  // Insert ahead of the first later air date, retaining curated crossover blocks.
+  let following=null;
+  for(const row of items){
+   if(row.dataset.airdate && row.dataset.airdate>el.dataset.airdate){following=row;break;}
+  }
+  list.insertBefore(el,following);
+  if(following)items.splice(items.indexOf(following),0,el);else items.push(el);
+  seen.add(e.id);
+ }
+ items.forEach((row,index)=>{row.querySelector('.ord').textContent=String(index+1).padStart(3,'0')});
+ const totalStat=document.querySelector('.stats .stat .value');
+ if(totalStat)totalStat.textContent=String(items.length);
  render();
 }).catch(err=>{console.warn('Historical checklist available; live sync unavailable:',err.message);});
 </script><p class="footer-note">Designed as a dedicated One Chicago tracker with branded social preview and favicon assets. Your watch progress is saved locally in this browser.</p></body></html>
