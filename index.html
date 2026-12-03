@@ -988,7 +988,7 @@ function render(){
  for(const row of items){
   const box=row.querySelector('input[data-id]');if(!box)continue;
   box.checked=!!done[box.dataset.id];row.classList.toggle('done',box.checked);if(box.checked)checked++;
-  const exclude=!!((series&&row.dataset.series!==series)||(cross&&!row.classList.contains('cross'))||(q&&!(row.dataset.search||'').includes(q)));
+  const exclude=!!((series&&row.dataset.series!==series)||(cross&&!row.classList.contains('crossover'))||(q&&!(row.dataset.search||'').includes(q)));
   row.hidden=exclude;
   row.style.setProperty('display',exclude?'none':'grid','important');
  }
