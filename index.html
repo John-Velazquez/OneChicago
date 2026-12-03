@@ -161,13 +161,13 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
 </header>
 <section class="intro">
 <h2>Full episode-by-episode watch checklist</h2>
-<p class="muted">Chicago Fire, Chicago P.D., Chicago Med — through October 11, 2026. All aired episodes from Chicago Fire, Chicago P.D., Chicago Med, Law &amp; Order: SVU, FBI, FBI: Most Wanted and FBI: International are included; Chicago Justice appears only for the three-part crossover. Crossovers are explicitly grouped in story sequence. Between those events, a practical alternating-season viewing order is used; that order is <b>not a fully verified in-universe chronology</b> for every standalone episode, especially during 2014–2018. For the finer fan-curated story timeline, consult <a href="https://onechicago.vercel.app/">One Chicago Roster</a>.</p>
+<p class="muted">Chicago Fire, Chicago P.D., Chicago Med — through October 11, 2026. All aired episodes from Chicago Fire, Chicago P.D., Chicago Med, FBI, FBI: Most Wanted and FBI: International are included; SVU and Chicago Justice appear only for their connected crossover chapters. Crossovers are explicitly grouped in story sequence. Between those events, a practical alternating-season viewing order is used; that order is <b>not a fully verified in-universe chronology</b> for every standalone episode, especially during 2014–2018. For the finer fan-curated story timeline, consult <a href="https://onechicago.vercel.app/">One Chicago Roster</a>.</p>
 </section>
 <section class="stats" aria-label="Watch order stats">
   <div class="stat"><span class="label">Episodes</span><span class="value">796</span><small>All watch-order entries in this checklist</small></div>
   <div class="stat"><span class="label">Crossovers</span><span class="value">15</span><small>Major crossover events aligned in story sequence</small></div>
   <div class="stat"><span class="label">Timeline</span><span class="value">2012–2026</span><small>Through the October 11, 2026 current-season point</small></div>
-  <div class="stat"><span class="label">Includes</span><span class="value">6 shows + 2 FBI spinoffs</span><small>Full SVU and FBI-family episode lists; Chicago Justice crossover only</small></div>
+  <div class="stat"><span class="label">Includes</span><span class="value">6 shows + 2 FBI spinoffs</span><small>Full FBI-family episode lists; SVU and Justice crossover only</small></div>
 </section>
 <section class="legend" aria-label="Legend">
   <span class="legend-title">Legend</span>
@@ -1016,12 +1016,12 @@ fetch('./data/episodes.json?nocache='+Date.now(),{cache:'no-store'}).then(r=>{if
  // Preserve the 796 curated chapters, then insert every aired episode from the
  // connected series into its chronological slot without losing existing watch progress.
  const showMeta={
-   Fire:['CF','cf'],Med:['CM','cm'],'P.D.':['PD','pd'],SVU:['SVU','svu'],
+   Fire:['CF','cf'],Med:['CM','cm'],'P.D.':['PD','pd'],
    FBI:['FBI','fbi'],'Most Wanted':['MW','mw'],International:['INT','intl']
  };
  const normalize=e=>{
   const show=({'Chicago Fire':'Fire','Chicago Med':'Med','Chicago P.D.':'P.D.',
-   'Law & Order: Special Victims Unit':'SVU','FBI: Most Wanted':'Most Wanted',
+   'FBI: Most Wanted':'Most Wanted',
    'FBI: International':'International',PD:'P.D.'})[e.show]||e.show;
   const code=e.code||('S'+String(e.season||0).padStart(2,'0')+'E'+String(e.number||0).padStart(2,'0'));
   return {show,code,id:show+' '+code,raw:e};
