@@ -972,6 +972,7 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
 <li class="ep " data-series="Fire" data-search="fire s15e01 "><span class="ord">790</span><input aria-label="Watched Fire S15E01" type="checkbox" data-id="Fire S15E01"><span class="series cf">CF</span><span class="code">S15E01</span><span></span></li>
 <li class="ep " data-series="P.D." data-search="p.d. s14e01 "><span class="ord">791</span><input aria-label="Watched P.D. S14E01" type="checkbox" data-id="P.D. S14E01"><span class="series pd">PD</span><span class="code">S14E01</span><span></span></li></ul><script>
 const key='chicagoWatchOrder2026';
+// Filter visibility patch: 2026-12-02.
 let done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
 let items=[...document.querySelectorAll('.ep')];
 const list=document.getElementById('episodes'), progress=document.getElementById('progress');
@@ -987,7 +988,9 @@ function render(){
  for(const row of items){
   const box=row.querySelector('input[data-id]');if(!box)continue;
   box.checked=!!done[box.dataset.id];row.classList.toggle('done',box.checked);if(box.checked)checked++;
-  row.hidden=!!((series&&row.dataset.series!==series)||(cross&&!row.classList.contains('cross'))||(q&&!row.dataset.search.includes(q)));
+  const exclude=!!((series&&row.dataset.series!==series)||(cross&&!row.classList.contains('cross'))||(q&&!(row.dataset.search||'').includes(q)));
+  row.hidden=exclude;
+  row.style.setProperty('display',exclude?'none':'grid','important');
  }
  progress.textContent=checked+' watched · '+items.length+' entries';
 }
