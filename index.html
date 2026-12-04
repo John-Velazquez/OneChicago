@@ -98,6 +98,7 @@ p{line-height:1.6}
 .chip.med::before{background:var(--med);box-shadow:0 0 14px rgba(79,224,168,.7)}
 .chip.svu::before{background:var(--svu);box-shadow:0 0 14px rgba(190,134,255,.7)}
 .chip.cross::before{background:var(--cross);box-shadow:0 0 14px rgba(255,214,107,.7)}
+.show-progress{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:0 0 16px}.show-progress-card{padding:12px 14px;border:1px solid rgba(255,255,255,.13);border-radius:15px;background:rgba(255,255,255,.06)}.show-progress-card strong{display:block;margin-bottom:6px;font-size:13px}.show-progress-card small{color:#d6e3f6}.show-progress-bar{height:7px;border-radius:999px;background:rgba(255,255,255,.15);overflow:hidden;margin:9px 0 5px}.show-progress-fill{display:block;height:100%;background:#8ac5ff;border-radius:inherit}.watch-tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 0 14px}.watch-notice{margin:10px 0;padding:12px 14px;border:1px solid rgba(255,214,107,.25);border-radius:12px;background:rgba(255,214,107,.08);color:#fff}.watch-notice[hidden]{display:none!important}.watch-tools input[type=file]{display:none}.watch-tools button{font-size:13px}.watch-check-status{font-size:12px;color:var(--muted);padding:6px 2px}
 .bar{position:sticky;top:10px;background:rgba(9,20,36,.78);backdrop-filter:blur(18px);padding:12px 14px;border-radius:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;z-index:3;box-shadow:var(--shadow);margin-bottom:16px}
 #progress{font-weight:800;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.12)}
 input[type=search],select,button{padding:10px 12px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.08);color:var(--text);outline:none}
@@ -180,6 +181,9 @@ input[type="checkbox"]{width:18px;height:18px;accent-color:#8ac5ff}
   <span class="chip cross">FBI: Most Wanted · FBI: International (all episodes)</span>
   <span class="chip cross">Highlighted crossover episode</span>
 </section>
+<section aria-label="Progress by show" id="showProgress" class="show-progress"></section>
+<div id="crossoverNotice" class="watch-notice" hidden role="status"></div>
+<div class="watch-tools"><button id="exportProgress" type="button">Back up watched history</button><button id="importProgress" type="button">Restore watched history</button><input id="restoreFile" type="file" accept=".json,application/json" aria-label="Choose progress backup"><button id="verifyEpisodes" type="button">Check episode data</button><span id="verifyStatus" class="watch-check-status">Episode data check not run</span></div>
 <div class="bar"><span id="progress">0 watched</span><input type="search" id="search" placeholder="Find season / episode / crossover"><select id="series"><option value="">All shows</option><option>Fire</option><option>P.D.</option><option>Med</option><option>SVU</option><option>Justice</option><option value="Most Wanted">FBI: Most Wanted</option><option value="International">FBI: International</option></select><label><input id="onlyCross" type="checkbox"> Crossovers only</label><button id="hideWatched" type="button" aria-pressed="false">Hide watched</button><button id="clear">Clear watched</button><button onclick="window.print()">Print</button></div><ul class="listing" id="episodes">
 <li class="ep " data-series="Fire" data-search="fire s01e01 "><span class="ord">001</span><input aria-label="Watched Fire S01E01" type="checkbox" data-id="Fire S01E01"><span class="series cf">CF</span><span class="code">S01E01</span><span></span></li>
 <li class="ep " data-series="Fire" data-search="fire s01e02 "><span class="ord">002</span><input aria-label="Watched Fire S01E02" type="checkbox" data-id="Fire S01E02"><span class="series cf">CF</span><span class="code">S01E02</span><span></span></li>
@@ -998,12 +1002,74 @@ function render(){
   row.style.setProperty('display',exclude?'none':'grid','important');
  }
  progress.textContent=checked+' watched · '+items.length+' entries';
+ const labels={Fire:'Chicago Fire',Med:'Chicago Med','P.D.':'Chicago P.D.',SVU:'Law & Order: SVU',Justice:'Chicago Justice','Most Wanted':'FBI: Most Wanted',International:'FBI: International'};
+ const stats={};
+ for(const row of items){const show=row.dataset.series,box=row.querySelector('input[data-id]');if(!box)continue;
+  if(!stats[show])stats[show]={total:0,watched:0};stats[show].total++;if(done[box.dataset.id])stats[show].watched++;
+ }
+ document.getElementById('showProgress').innerHTML=Object.entries(stats).map(([show,record])=>{
+  const pct=Math.round(100*record.watched/record.total);
+  return '<div class="show-progress-card"><strong>'+escapeHTML(labels[show]||show)+'</strong><div class="show-progress-bar"><span class="show-progress-fill" style="width:'+pct+'%"></span></div><small>'+record.watched+' / '+record.total+' watched · '+pct+'%</small></div>';
+ }).join('');
+ const nextCross=items.find(row=>row.classList.contains('crossover')&&!done[row.querySelector('input[data-id]')?.dataset.id]);
+ const notice=document.getElementById('crossoverNotice');
+ if(nextCross){
+  const id=nextCross.querySelector('input[data-id]')?.dataset.id||'';
+  const index=items.indexOf(nextCross);let before=0;
+  for(let i=0;i<index;i++){const b=items[i].querySelector('input[data-id]');if(b&&!done[b.dataset.id])before++}
+  if(before<=3){
+   notice.hidden=false;notice.textContent=before===0?'Crossover next: '+id:'Upcoming crossover: '+id+' ('+before+' unwatched episode'+(before===1?'':'s')+' before it)';
+  }else notice.hidden=true;
+ }else notice.hidden=true;
 }
 list.addEventListener('change',e=>{
  if(e.target.matches('input[data-id]')){done[e.target.dataset.id]=e.target.checked;localStorage.setItem(key,JSON.stringify(done));render();}
 });
 ['search','series','onlyCross'].forEach(id=>document.getElementById(id).addEventListener('input',render));
 document.getElementById('hideWatched').addEventListener('click',()=>{hideWatched=!hideWatched;localStorage.setItem(hideWatchedKey,String(hideWatched));render();});
+// Backup uses the same local progress key, and is opt-in; it never sends watch history to a server.
+document.getElementById('exportProgress').addEventListener('click',()=>{
+ const backup={format:'onechicago-watch-progress',version:1,exportedAt:new Date().toISOString(),watched:done};
+ const file=new Blob([JSON.stringify(backup,null,2)],{type:'application/json'});
+ const link=document.createElement('a');link.href=URL.createObjectURL(file);
+ link.download='one-chicago-watch-history.json';document.body.appendChild(link);link.click();link.remove();
+ setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+});
+document.getElementById('importProgress').addEventListener('click',()=>document.getElementById('restoreFile').click());
+document.getElementById('restoreFile').addEventListener('change',async event=>{
+ const file=event.target.files?.[0];if(!file)return;
+ try{
+  if(file.size>2*1024*1024)throw Error('Backup exceeds 2 MB.');
+  const backup=JSON.parse(await file.text());
+  if(backup.format!=='onechicago-watch-progress'||backup.version!==1||!backup.watched||typeof backup.watched!=='object'||Array.isArray(backup.watched))throw Error('Not a valid One Chicago backup.');
+  const incoming=Object.entries(backup.watched);
+  if(incoming.some(([id,val])=>id.length>120||typeof val!=='boolean'))throw Error('Invalid watched records.');
+  const count=incoming.filter(([,val])=>val).length;
+  if(!confirm('Restore '+count+' watched episodes? This replaces your current checkmarks.'))return;
+  done=Object.fromEntries(incoming);localStorage.setItem(key,JSON.stringify(done));render();
+  document.getElementById('verifyStatus').textContent='Watched-history backup restored.';
+ }catch(error){document.getElementById('verifyStatus').textContent='Restore failed: '+error.message;}
+ finally{event.target.value='';}
+});
+function checkEpisodeData(){
+ const errors=[],warnings=[],ids=new Set(),knownDates=/^\\d{4}-\\d{2}-\\d{2}$/;
+ let previousDate='',previousId='';
+ for(const row of items){
+  const id=row.querySelector('input[data-id]')?.dataset.id||'';
+  if(!id){errors.push('Missing episode ID');continue}
+  if(ids.has(id))errors.push('Duplicate episode: '+id);ids.add(id);
+  const date=row.dataset.airdate;
+  if(!date||!knownDates.test(date)||Number.isNaN(Date.parse(date+'T00:00:00Z')))warnings.push('Missing/invalid air date: '+id);
+  else{
+   if(previousDate&&date<previousDate)errors.push('Out of air-date order: '+previousId+' before '+id);
+   previousDate=date;previousId=id;
+  }
+ }
+ const status=errors.length?'Episode check: '+errors.length+' error(s)':warnings.length?'Episode check: '+warnings.length+' warning(s)':'Episode check: '+items.length+' entries, no duplicates or ordering errors';
+ document.getElementById('verifyStatus').textContent=status;
+ if(errors.length||warnings.length)alert((errors.concat(warnings)).slice(0,15).join('\\n')+'\\n\\nNote: This checks local data consistency, not independent network verification.');
+}
+document.getElementById('verifyEpisodes').addEventListener('click',checkEpisodeData);
 document.getElementById('clear').addEventListener('click',()=>{if(confirm('Reset all watched checkmarks?')){done={};localStorage.removeItem(key);render();}});
 render();
 // Watch order follows original broadcast air dates, including crossover chapters.
