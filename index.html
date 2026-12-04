@@ -1052,7 +1052,7 @@ document.getElementById('restoreFile').addEventListener('change',async event=>{
  finally{event.target.value='';}
 });
 function checkEpisodeData(){
- const errors=[],warnings=[],ids=new Set(),knownDates=/^\\d{4}-\\d{2}-\\d{2}$/;
+ const errors=[],warnings=[],ids=new Set(),knownDates=/^\d{4}-\d{2}-\d{2}$/;
  let previousDate='',previousId='';
  for(const row of items){
   const id=row.querySelector('input[data-id]')?.dataset.id||'';
@@ -1067,7 +1067,7 @@ function checkEpisodeData(){
  }
  const status=errors.length?'Episode check: '+errors.length+' error(s)':warnings.length?'Episode check: '+warnings.length+' warning(s)':'Episode check: '+items.length+' entries, no duplicates or ordering errors';
  document.getElementById('verifyStatus').textContent=status;
- if(errors.length||warnings.length)alert((errors.concat(warnings)).slice(0,15).join('\\n')+'\\n\\nNote: This checks local data consistency, not independent network verification.');
+ if(errors.length||warnings.length)alert((errors.concat(warnings)).slice(0,15).join('\n')+'\n\nNote: This checks local data consistency, not independent network verification.');
 }
 document.getElementById('verifyEpisodes').addEventListener('click',checkEpisodeData);
 document.getElementById('clear').addEventListener('click',()=>{if(confirm('Reset all watched checkmarks?')){done={};localStorage.removeItem(key);render();}});
