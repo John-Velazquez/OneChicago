@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:33:25.176830+00:00",
+  "generatedAt": "2026-12-11T04:28:35.648320+00:00",
   "source": "TVmaze",
   "episodes": [
     {
@@ -9890,6 +9890,26 @@
       "title": "Last Christmas I Gave You My Heart...",
       "airdate": "2026-12-09",
       "airstamp": "2026-12-10T01:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "Fire S15E08",
+      "show": "Fire",
+      "code": "S15E08",
+      "title": "Sanctuary",
+      "airdate": "2026-12-09",
+      "airstamp": "2026-12-10T02:00:00+00:00",
+      "crossover": false,
+      "note": ""
+    },
+    {
+      "id": "P.D. S14E08",
+      "show": "P.D.",
+      "code": "S14E08",
+      "title": "Winter Son",
+      "airdate": "2026-12-09",
+      "airstamp": "2026-12-10T03:00:00+00:00",
       "crossover": false,
       "note": ""
     }
